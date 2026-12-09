@@ -320,6 +320,12 @@ html:not(.listo) .pie{visibility:hidden}
 .cine-son[aria-pressed="true"]{background:rgba(238,3,32,.85);border-color:transparent}
 .cine-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;font-size:17px;padding:16px 26px}
 @media(max-width:800px){.cine-m{aspect-ratio:4/5}.cine-s{bottom:74px;font-size:16px}.cine-b button{font-size:13px;padding:10px 13px}.cine-ancho .cine-m{aspect-ratio:16/9}.cine-ancho .cine-s{bottom:10px;font-size:14px}.cine-ancho .cine-b{top:10px;bottom:auto}}
+/* Video con la marca de agua de 7VS abajo a la derecha (ΩΜΕΓΑ©): se ve completo y sin viñeta, los botones van arriba y los subtítulos por encima de la marca */
+.cine-marca video{object-fit:contain}
+.cine-marca .cine-m::after{display:none}
+.cine-marca .cine-s{bottom:max(12%,clamp(64px,9vh,110px))}
+@media(min-width:801px){.cine-marca .cine-b{top:clamp(14px,2vw,26px);bottom:auto}}
+@media(max-width:800px){.cine-marca.cine-ancho .cine-s{bottom:12%}}
 
 /* © de software registrado junto a OMEGA y Software Factory */
 .regc{display:inline;font-size:.42em;line-height:0;position:relative;top:-.95em;margin-left:.07em;letter-spacing:0;font-weight:600;text-decoration:none;font-style:normal}

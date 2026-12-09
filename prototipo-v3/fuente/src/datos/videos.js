@@ -1,6 +1,7 @@
 // Videos de capítulo. Un video solo aparece en la página cuando ya tiene sus archivos en medios/web (ya: true).
 // sub: [desde, hasta, inglés, español] en segundos, medidos sobre el video editado (voz en inglés).
 // ancho: en celular se ve completo en 16:9 (lleva pantallas que no se deben recortar).
+// marca: lleva la marca de agua de 7VS abajo a la derecha; los botones van arriba y los subtítulos por encima.
 // Se genera con medios/edicion/videosjs.py a partir de medios/edicion/edl/*.json.
 export const VIDEOS = {
   entrada: { ya: true, ancho: true, t: 'Software Factory© y ΩΜΕΓΑ©, en dos minutos', d: 'Luz que viaja por una fibra y capas de datos; después, cómo sale un desarrollo con agentes de IA unidos por un mismo hilo: especificación, código ABAP, app Fiori, integración en la nube, pruebas comprobadas en el sistema y entrega; todo lo que entrega la fábrica; y la revelación de ΩΜΕΓΑ©: tus datos vueltos conocimiento, predicciones de modelos reales, mesa de decisión y un agente que vigila cada decisión. Música orquestal.', sub: [
@@ -62,30 +63,30 @@ export const VIDEOS = {
     [9.25, 13, 'All on one thread that never breaks.', 'Todos en un mismo hilo que nunca se corta.'],
     [13.35, 15.6, 'Within your rules.', 'Dentro de tus reglas.'],
   ] },
-  plataforma: { ya: true, ancho: true, t: 'ΩΜΕΓΑ© por dentro: de tus datos a la decisión', d: 'Miles de cifras que nadie alcanza a leer y un infinito que se vuelve ΩΜΕΓΑ©. Capa por capa: conexión a tus sistemas, datos validados contra su origen, conocimiento, temas, indicadores y predicciones de modelos reales. La revisión de cada proyecto cada mes con señales, un caso abierto con su evidencia, la mesa de decisión, la aprobación de dos personas, el agente que vigila cada decisión y cada empresa viendo solo lo suyo. Nube, datos, integraciones e IA en un solo lugar. Datos ilustrativos. Música orquestal.', sub: [
-    [0.65, 4.2, 'Every month, your systems produce thousands of numbers.', 'Cada mes, tus sistemas producen miles de cifras.'],
-    [4.85, 6.7, 'No one has time to read them all.', 'Nadie tiene tiempo de leerlas todas.'],
-    [12.3, 13.4, 'ΩΜΕΓΑ© does.', 'ΩΜΕΓΑ© sí.'],
-    [18.45, 23.1, 'Layer by layer: connected, cleaned and checked against the source.', 'Capa por capa: conectados, limpios y validados contra su origen.'],
-    [23.55, 25, 'Only real data.', 'Solo datos reales.'],
-    [25.6, 29.1, 'Your data, from every system, becomes knowledge.', 'Tus datos, de todos tus sistemas, se vuelven conocimiento.'],
-    [29.9, 31.4, 'What happened.', 'Lo que pasó.'],
-    [31.4, 33.2, 'What may happen.', 'Lo que puede pasar.'],
-    [33.8, 37.35, 'Predictions come from real models, not guesses.', 'Las predicciones salen de modelos reales, no de suposiciones.'],
-    [38.25, 40.9, 'It checks every project, every month.', 'Revisa cada proyecto, cada mes.'],
-    [41.45, 45.4, 'Margin. Unbilled work. Cost without income.', 'Margen. Trabajo sin facturar. Costo sin ingreso.'],
-    [48.2, 50.75, 'When something’s off, it opens a case.', 'Cuando algo no cuadra, abre un caso.'],
-    [51.05, 53.6, 'With the evidence behind it.', 'Con la evidencia detrás.'],
-    [55.9, 57.6, 'At the decision table:', 'En la mesa de decisión:'],
-    [57.7, 61.2, 'the root cause, the evidence, the options.', 'la causa raíz, la evidencia, las opciones.'],
-    [62.6, 65.3, 'Every action is approved by two people.', 'Cada acción la aprueban dos personas.'],
-    [66.35, 69.2, 'Every decision gets an agent that keeps watch.', 'Cada decisión tiene un agente que la vigila.'],
-    [70.25, 73.2, 'If it doesn’t work, it comes back to the table.', 'Si no funciona, vuelve a la mesa.'],
-    [75.1, 79.3, 'Each company, each team, sees only what’s theirs.', 'Cada empresa y cada área ve solo lo suyo.'],
-    [79.7, 83.4, 'Cloud, data, integrations and AI.', 'Nube, datos, integraciones e IA.'],
-    [84.6, 86.3, 'All in one place.', 'Todo en un solo lugar.'],
-    [87.65, 88.55, 'ΩΜΕΓΑ©.', 'ΩΜΕΓΑ©.'],
-    [89.25, 92.9, 'From data to decisions that never get lost.', 'De los datos a decisiones que no se pierden.'],
+  plataforma: { ya: true, ancho: true, marca: true, t: 'ΩΜΕΓΑ© por dentro: de tus datos a la decisión', d: 'Miles de cifras que nadie alcanza a leer y un infinito que se vuelve ΩΜΕΓΑ©. Capa por capa: conexión a tus sistemas, datos validados contra su origen, conocimiento, temas, indicadores y predicciones de modelos reales. La revisión de cada proyecto cada mes con señales, un caso abierto con su evidencia, la mesa de decisión, la aprobación de dos personas, el agente que vigila cada decisión y cada empresa viendo solo lo suyo. Nube, datos, integraciones e IA en un solo lugar. Datos ilustrativos. Música orquestal.', sub: [
+    [3.65, 7.2, 'Every month, your systems produce thousands of numbers.', 'Cada mes, tus sistemas producen miles de cifras.'],
+    [7.85, 9.7, 'No one has time to read them all.', 'Nadie tiene tiempo de leerlas todas.'],
+    [15.3, 16.4, 'ΩΜΕΓΑ© does.', 'ΩΜΕΓΑ© sí.'],
+    [21.45, 26.1, 'Layer by layer: connected, cleaned and checked against the source.', 'Capa por capa: conectados, limpios y validados contra su origen.'],
+    [26.55, 28, 'Only real data.', 'Solo datos reales.'],
+    [28.6, 32.1, 'Your data, from every system, becomes knowledge.', 'Tus datos, de todos tus sistemas, se vuelven conocimiento.'],
+    [32.9, 34.4, 'What happened.', 'Lo que pasó.'],
+    [34.4, 36.2, 'What may happen.', 'Lo que puede pasar.'],
+    [36.8, 40.35, 'Predictions come from real models, not guesses.', 'Las predicciones salen de modelos reales, no de suposiciones.'],
+    [41.25, 43.9, 'It checks every project, every month.', 'Revisa cada proyecto, cada mes.'],
+    [44.45, 48.4, 'Margin. Unbilled work. Cost without income.', 'Margen. Trabajo sin facturar. Costo sin ingreso.'],
+    [51.2, 53.75, 'When something’s off, it opens a case.', 'Cuando algo no cuadra, abre un caso.'],
+    [54.05, 56.6, 'With the evidence behind it.', 'Con la evidencia detrás.'],
+    [58.9, 60.6, 'At the decision table:', 'En la mesa de decisión:'],
+    [60.7, 64.2, 'the root cause, the evidence, the options.', 'la causa raíz, la evidencia, las opciones.'],
+    [65.6, 68.3, 'Every action is approved by two people.', 'Cada acción la aprueban dos personas.'],
+    [69.35, 72.2, 'Every decision gets an agent that keeps watch.', 'Cada decisión tiene un agente que la vigila.'],
+    [73.25, 76.2, 'If it doesn’t work, it comes back to the table.', 'Si no funciona, vuelve a la mesa.'],
+    [78.1, 82.3, 'Each company, each team, sees only what’s theirs.', 'Cada empresa y cada área ve solo lo suyo.'],
+    [82.7, 86.4, 'Cloud, data, integrations and AI.', 'Nube, datos, integraciones e IA.'],
+    [87.6, 89.3, 'All in one place.', 'Todo en un solo lugar.'],
+    [90.65, 91.55, 'ΩΜΕΓΑ©.', 'ΩΜΕΓΑ©.'],
+    [92.25, 95.9, 'From data to decisions that never get lost.', 'De los datos a decisiones que no se pierden.'],
   ] },
   sf2: { ya: true, ancho: true, t: 'Software Factory© 2, próximamente: muchos requerimientos a la vez, sin perder el hilo', d: 'Las capas de la Software Factory© 1 con su compuerta; luego lo que trae la 2, que llega próximamente: un coordinador reparte un agente de IA por requerimiento, todos en un mismo hilo. El flujo de ABAP del pedido a un paquete listo para transporte, cada cambio releído en el sistema, ocho aplicaciones a la vez, solo sube lo tuyo y lo autoriza una persona, las capas que la 2 agrega encima de la 1 y lo próximo: aprendizaje y autonomía. Música orquestal.', sub: [
     [1.25, 5.3, 'Software Factory© 1 builds one request, end to end.', 'La Software Factory© 1 construye un requerimiento de principio a fin.'],

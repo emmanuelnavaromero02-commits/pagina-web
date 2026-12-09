@@ -54,23 +54,49 @@ ${empieza('¿Qué experiencia te hace falta?', 'Dinos qué sistema y qué proble
 };
 
 const AREAS = ['Software Factory©', 'Integración empresarial', 'Nube y datos gobernados', 'IA operacional', 'ΩΜΕΓΑ©', 'Software Factory© 2', 'Diagnóstico inicial'];
+// El formulario va al servicio de contacto del sitio (API Gateway + Lambda + SES, en infra/). Si no responde, se ofrece mandarlo por correo con el mensaje listo.
+const ENVIO = 'https://api.7businesssolutions.com/v1/contact';
+const SERVICIO = { 'Software Factory©': 'software-factory', 'Software Factory© 2': 'software-factory', 'Integración empresarial': 'enterprise-integration', 'Nube y datos gobernados': 'cloud-data', 'IA operacional': 'operational-ai', 'ΩΜΕΓΑ©': 'enterprise-copilot', 'Diagnóstico inicial': 'initial-diagnosis' };
 // el área se llena sola según la página de la que vienes
 const areaDe = (r = '') => r.startsWith('/software-factory-2') ? 'Software Factory© 2' : /^\/(plataforma|decision-7)/.test(r) ? 'ΩΜΕΓΑ©' : /software-factory|fabrica/.test(r) ? 'Software Factory©' : /integrations|sap-erp|servicios\/sap/.test(r) ? 'Integración empresarial' : /cloud-data|nube/.test(r) ? 'Nube y datos gobernados' : /enterprise-ai|\/ia$/.test(r) ? 'IA operacional' : 'Diagnóstico inicial';
 const campo = (id, t, x = '', op = '') => `<p class="campo"><label for="c-${id}">${t}${op ? ` <span>${op}</span>` : ''}</label><input id="c-${id}" name="${id}" ${x}></p>`;
 const contacto = {
   titulo: 'Contacto', color: '#050A14', fotos: ['tierra'], clase: 'contacto',
   html: (S) => `<section class="escena cont" data-esc="c"><div class="cont-p"><h1>Dilo como lo dices en la oficina.</h1><p class="gr">Lo que escribas en el mensaje aparece en la pared. Con el proceso, lo que lo frena y lo que necesitas lograr, basta para empezar.</p>
-<form id="cf" novalidate><p class="campo"><label for="c-msj">¿Qué necesitas?</label><textarea id="c-msj" name="msj" rows="4" maxlength="1200" required placeholder="Necesito…">${esc(S.frase || '')}</textarea></p>${campo('nom', 'Tu nombre', 'required autocomplete="name"')}${campo('emp', 'Tu empresa', 'required autocomplete="organization"')}${campo('cor', 'Correo corporativo', 'type="email" required autocomplete="email"')}${campo('tel', 'Teléfono', 'type="tel" autocomplete="tel"', 'si quieres que te llamemos')}
+<form id="cf" novalidate><p class="campo"><label for="c-msj">¿Qué necesitas?</label><textarea id="c-msj" name="msj" rows="4" maxlength="1200" required placeholder="Necesito…">${esc(S.frase || '')}</textarea></p>${campo('nom', 'Tu nombre', 'required minlength="2" maxlength="120" autocomplete="name"')}${campo('emp', 'Tu empresa', 'required minlength="2" maxlength="160" autocomplete="organization"')}${campo('cor', 'Correo corporativo', 'type="email" required maxlength="254" autocomplete="email"')}${campo('tel', 'Teléfono', 'type="tel" maxlength="30" autocomplete="tel"', 'si quieres que te llamemos')}
 <p class="campo"><label for="c-area">Área de interés</label><select id="c-area" name="area">${AREAS.map((a) => `<option${a === areaDe(S.desde) ? ' selected' : ''}>${a}</option>`).join('')}</select></p>
 <p class="acepta"><input type="checkbox" id="c-ok" name="ok" required><label for="c-ok">He leído el <a href="#/privacidad">aviso de privacidad</a> y entiendo el tratamiento necesario para responder esta solicitud.</label></p>
-<p class="err" role="alert" hidden></p>${botB('Solicitar diagnóstico', 'c-env', 'rojo', 'submit')}<p class="ilus">Este es un prototipo: el formulario no envía nada.</p></form>
-<div class="listo" tabindex="-1" hidden><h2>Gracias por escribirnos.</h2><p class="gr">Nuestro objetivo es responder en un día hábil.</p><p class="ilus">Este prototipo no envió nada.</p><button type="button" class="enl" id="c-otra">Escribir otro</button></div></div></section>
+<p class="err" role="alert" hidden></p>${botB('Solicitar diagnóstico', 'c-env', 'rojo', 'submit')}</form>
+<div class="listo" tabindex="-1" hidden><h2>Gracias por escribirnos.</h2><p class="gr">Nuestro objetivo es responder en un día hábil.</p><button type="button" class="enl" id="c-otra">Escribir otro</button></div></div></section>
 <section class="opaco directo"><h2>O directo</h2><p class="dir-g"><a href="mailto:${CORREO}">${CORREO}</a></p><p>Proyectos, servicios y diagnósticos</p><p class="dir-g"><a href="${TELH}">${TEL}</a></p><p class="dir-g dir-s"><a href="mailto:${CORREOF}">${CORREOF}</a></p><p>Facturación y operaciones financieras</p></section>
 ${filas('Qué sigue después', [['Entendemos el caso', 'Revisamos el contexto e identificamos el bloqueo principal.'], ['Definimos el alcance', 'Acordamos el objetivo, las fuentes necesarias y una ruta viable.'], ['Proponemos el siguiente paso', 'Un piloto concreto o una ruta por fases.']])}`,
   esc: { c: (S) => { const t = new TuFrase({ guia: 'Aquí va tu frase.', foto: 'tierra', seguro: (m) => m.movil ? { t: 90, r: 22, b: m.h * .58, l: 22 } : { t: 120, r: m.w * .5, b: 80, l: m.w * .042 } }); t.txt = S.frase || ''; return t; } },
   listo(raiz, S) {
-    const $ = (q) => raiz.querySelector(q), f = $('#cf'), e = S.escena('c'), er = $('.err'), N = { msj: 'qué necesitas', nom: 'tu nombre', emp: 'tu empresa', cor: 'un correo válido', ok: 'la casilla del aviso de privacidad' }; $('#c-msj').addEventListener('input', (v) => { S.frase = v.target.value; S.m && e.escribe(S.m, v.target.value); });
-    f.addEventListener('submit', (v) => { v.preventDefault(); const mal = [...f.elements].filter((q) => q.name && !q.checkValidity()); [...f.elements].forEach((q) => q.name && q.setAttribute('aria-invalid', mal.includes(q))); if (mal.length) { er.hidden = false; er.textContent = 'Falta ' + mal.map((q) => N[q.name]).filter(Boolean).join(', ').replace(/, ([^,]*)$/, ' y $1') + '.'; mal[0].focus(); return; } er.hidden = true; f.hidden = true; const l = $('.listo'); l.hidden = false; l.focus(); });
+    const $ = (q) => raiz.querySelector(q), f = $('#cf'), e = S.escena('c'), er = $('.err'), bt = $('#c-env'), t0 = Date.now(), N = { msj: 'qué necesitas', nom: 'tu nombre', emp: 'tu empresa', cor: 'un correo válido', tel: 'un teléfono válido', ok: 'la casilla del aviso de privacidad' }; $('#c-msj').addEventListener('input', (v) => { S.frase = v.target.value; S.m && e.escribe(S.m, v.target.value); });
+    f.addEventListener('submit', async (v) => {
+      v.preventDefault(); if (bt.disabled) return;
+      const d = Object.fromEntries(new FormData(f)), tel = (d.tel || '').trim(), cor = (d.cor || '').trim();
+      $('#c-tel').setCustomValidity(tel && !/^[+0-9 ().-]{6,30}$/.test(tel) ? 'Teléfono no válido' : '');
+      $('#c-cor').setCustomValidity(cor && !/^[^@ ]+@[^@ ]+[.][^@ ]+$/.test(cor) ? 'Correo no válido' : '');
+      const mal = [...f.elements].filter((q) => q.name && !q.checkValidity()); [...f.elements].forEach((q) => q.name && q.setAttribute('aria-invalid', mal.includes(q))); if (mal.length) { er.hidden = false; er.textContent = 'Falta ' + mal.map((q) => N[q.name]).filter(Boolean).join(', ').replace(/, ([^,]*)$/, ' y $1') + '.'; mal[0].focus(); return; }
+      er.hidden = true;
+      const area = d.area || 'Diagnóstico inicial', nom = d.nom.trim(), emp = d.emp.trim(), msj = `Área de interés: ${area}
+
+${d.msj.trim()}`;
+      const datos = { name: nom, company: emp, email: cor, ...(tel ? { phone: tel } : {}), service: SERVICIO[area] || 'initial-diagnosis', message: msj, locale: 'es', privacyAccepted: true, website: '', formStartedAt: t0 };
+      const L = bt.querySelectorAll('.bot-a,.bot-b'), t1 = L[0].textContent; bt.disabled = true; L.forEach((x) => { x.textContent = 'Enviando…'; });
+      let st = 0; try { st = (await fetch(ENVIO, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(datos) })).status; } catch { st = 0; }
+      bt.disabled = false; L.forEach((x) => { x.textContent = t1; });
+      if (st === 200) { f.hidden = true; const l = $('.listo'); l.hidden = false; l.focus(); return; }
+      const cuerpo = `${msj}
+
+${nom}
+${emp}
+${cor}${tel ? `
+${tel}` : ''}`, a = `mailto:${CORREO}?subject=${encodeURIComponent('Solicitud de diagnóstico: ' + area)}&body=${encodeURIComponent(cuerpo)}`;
+      const pre = { 400: 'Revisa tus datos e inténtalo de nuevo, o ', 403: 'No pudimos validar el envío. Espera unos segundos e inténtalo de nuevo, o ', 429: 'Hay muchas solicitudes en este momento. Inténtalo en unos minutos, o ' }[st];
+      er.hidden = false; er.innerHTML = (pre || 'No pudimos enviar tu solicitud desde aquí. ') + `<a href="${a}">${pre ? 'mándala' : 'Mándala'} por correo con tu mensaje listo</a>.`;
+    });
     $('#c-otra').addEventListener('click', () => { f.hidden = false; $('.listo').hidden = true; f.reset(); $('#c-msj').value = ''; S.frase = ''; S.m && e.escribe(S.m, ''); $('#c-msj').focus(); });
   },
 };

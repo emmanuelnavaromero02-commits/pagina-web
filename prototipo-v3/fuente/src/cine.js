@@ -9,7 +9,7 @@ let idioma = 'es'; // se recuerda entre capítulos mientras dure la visita
 
 export const cineHTML = (k, cl = '') => {
   const v = VIDEOS[k]; if (!v?.ya) return '';
-  return `<section class="cine${v.ancho ? ' cine-ancho' : ''} ${cl}" data-cine="${k}" aria-label="Video: ${v.t}"><div class="cine-m"><video muted playsinline loop preload="none" poster="${BASE}${k}.webp" aria-label="${v.t}. ${v.d}"></video><p class="cine-s" aria-hidden="true"></p><div class="cine-b"><button type="button" class="cine-son" aria-pressed="false">Activar sonido</button><button type="button" class="cine-sub">${NOMBRE[idioma]}</button></div><button type="button" class="cine-play" hidden aria-label="Reproducir el video">Ver video</button></div></section>`;
+  return `<section class="cine${v.ancho ? ' cine-ancho' : ''}${v.marca ? ' cine-marca' : ''} ${cl}" data-cine="${k}" aria-label="Video: ${v.t}"><div class="cine-m"><video muted playsinline loop preload="none" poster="${BASE}${k}.webp" aria-label="${v.t}. ${v.d}"></video><p class="cine-s" aria-hidden="true"></p><div class="cine-b"><button type="button" class="cine-son" aria-pressed="false">Activar sonido</button><button type="button" class="cine-sub">${NOMBRE[idioma]}</button></div><button type="button" class="cine-play" hidden aria-label="Reproducir el video">Ver video</button></div></section>`;
 };
 
 export function cine(raiz, S) {
