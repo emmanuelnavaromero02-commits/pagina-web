@@ -1,0 +1,2483 @@
+{
+ "fichas": {
+  "software-factory/custom-development": {
+   "title": "Desarrollo a medida",
+   "intro": "Aplicaciones a la medida para los procesos que ningún sistema estándar cubre.",
+   "problem": "Las herramientas estándar cubren lo obvio. Lo que de verdad mueve a tu empresa casi siempre queda fuera y se resuelve con parches que nadie cotizó, pero que todos pagan.",
+   "whatWeDo": [
+    "Aplicaciones personalizadas para equipos de finanzas, operaciones, recursos humanos y atención al cliente.",
+    "Herramientas internas que reemplazan procesos basados en Excel con validaciones y trazabilidad definidas.",
+    "Integración con SAP, bases de datos empresariales, APIs internas y servicios en la nube.",
+    "Control de calidad, documentación, implementación y soporte L2/L3 según el alcance acordado.",
+    "Entrega iterativa con revisiones y criterios de aceptación acordados por ciclo.",
+    "Diseño consciente de la seguridad con acceso basado en roles y registro de auditoría."
+   ],
+   "useCases": [
+    "Aplicación interna que reemplaza un proceso crítico basado en Excel.",
+    "Plataforma operativa conectada a SAP, bases de datos y APIs internas.",
+    "Portal de atención al cliente con SSO y acceso basado en roles.",
+    "Interfaz de reportes que presenta datos validados al equipo directivo.",
+    "Modernización de aplicaciones anteriores con migración por fases.",
+    "Aplicación de flujo de trabajo entre empresas con aprobaciones y registro para auditoría."
+   ],
+   "capabilities": [
+    "Java",
+    "J2EE / JSE",
+    "Jruby",
+    ".NET",
+    "C#",
+    "ASP.NET",
+    "TypeScript",
+    "Python",
+    "ABAP",
+    "SQL",
+    "PostgreSQL",
+    "SQL Server"
+   ],
+   "deliverables": [
+    "Arquitectura documentada con diagramas versionados.",
+    "Ciclos de entrega acordados con revisión y criterios de aceptación.",
+    "Pipeline de CI/CD y observabilidad cuando formen parte del alcance acordado.",
+    "Manual de operación y transferencia al soporte L2/L3.",
+    "Hoja de ruta de evolución posterior a la puesta en producción, con revisiones acordadas.",
+    "Registro de actividad diseñado para apoyar la revisión de auditoría."
+   ],
+   "copilot": "En estos procesos, OMEGA© ayuda a reunir contexto, identificar diferencias o riesgos y preparar reportes o siguientes pasos para revisión humana."
+  },
+  "software-factory/enterprise-portals": {
+   "title": "Portales empresariales",
+   "intro": "Un solo lugar para que empleados, proveedores y clientes consulten, pidan y autoricen.",
+   "problem": "Si los formularios, las autorizaciones y los reportes no hablan con tus sistemas, el portal se vuelve otra versión de los hechos. Y deja de ser confiable.",
+   "whatWeDo": [
+    "Interfaces con SSO, permisos basados en roles e identidad corporativa.",
+    "Formularios, flujos de trabajo de aprobación y manejo de documentos integrados con el backend.",
+    "Reportes operativos disponibles dentro del portal con trazabilidad.",
+    "Diseño accesible y responsivo acorde con la marca corporativa.",
+    "Patrones de implementación seguros para audiencias internas y externas.",
+    "Registro de auditoría de aprobaciones, cambios y acceso a documentos."
+   ],
+   "useCases": [
+    "Portal del empleado para autoservicio de recursos humanos a través de SuccessFactors / SAP HCM.",
+    "Portal de proveedores con formularios de incorporación, carga de documentos y flujos de aprobación.",
+    "Portal de clientes con estado de pedidos, historial de facturación y tickets de casos.",
+    "Portal de operaciones internas con tableros y alertas entre sistemas.",
+    "Portal de cumplimiento y auditoría con búsqueda y exportación de evidencias.",
+    "Portal de socios con catálogos y reportes restringidos por rol."
+   ],
+   "capabilities": [
+    "Next.js / React",
+    "TypeScript",
+    "SSO / OIDC",
+    "Entra ID",
+    "REST / GraphQL",
+    "Tailwind",
+    "Backends Java / .NET",
+    "S3 + CloudFront",
+    "Federación de identidad"
+   ],
+   "deliverables": [
+    "Portal con áreas autenticadas y acceso basado en roles.",
+    "Formularios, flujos de trabajo y tableros integrados con sistemas internos.",
+    "Registro de auditoría de aprobaciones y cambios.",
+    "Biblioteca de componentes alineados a la marca corporativa.",
+    "Manual de operaciones y transferencia al soporte L2.",
+    "Línea base de rendimiento y accesibilidad (Core Web Vitals + WCAG)."
+   ],
+   "copilot": "Dentro de un portal, OMEGA© ayuda a encontrar información relevante, entender pendientes y preparar solicitudes o respuestas para revisión y aprobación."
+  },
+  "software-factory/internal-apps": {
+   "title": "Aplicaciones internas",
+   "intro": "Lo que hoy vive en un Excel, convertido en una aplicación con reglas, responsables y registro.",
+   "problem": "Un proceso crítico que vive en un archivo, mantenido por una sola persona, es un riesgo que no se ve. Hasta que esa persona se va de vacaciones.",
+   "whatWeDo": [
+    "Aplicaciones para cierres, conciliaciones, validaciones y reportes operativos.",
+    "Flujos de trabajo que reemplazan los hilos de aprobación de correo electrónico con procesos estructurados.",
+    "Los datos se validan al capturarlos, no después.",
+    "Reportes operativos vinculados a los datos de origen, no a exportaciones manuales.",
+    "Registro de auditoría de cada cambio con usuario, fecha y hora y fuente.",
+    "Transición por fases desde la hoja de cálculo anterior, con plan de reversión."
+   ],
+   "useCases": [
+    "Aplicación de cierre financiero con validaciones y controles de aprobación.",
+    "Aplicación de solicitud de cambio de recursos humanos a través de SAP HCM con registro para auditoría.",
+    "Aplicación de seguimiento de incidentes con tiempos de atención visibles.",
+    "Aplicación de control de gastos de adquisiciones con validación de políticas.",
+    "Aplicación de mesa de ayuda con integración ITSM y enrutamiento L1/L2.",
+    "Aplicación de evidencia de cumplimiento con documentos adjuntos y registro de revisión."
+   ],
+   "capabilities": [
+    "TypeScript / React",
+    "Node",
+    "Java",
+    "C# / .NET",
+    "PostgreSQL",
+    "SQL Server",
+    "Motores de flujo de trabajo",
+    "Autenticación/RBAC",
+    "Adaptadores OData"
+   ],
+   "deliverables": [
+    "Aplicación que reemplaza el proceso de Excel objetivo.",
+    "Reglas de validación y flujos de aprobación definidos con el negocio.",
+    "Reportes que coinciden (y reemplazan) el resultado de la hoja de cálculo.",
+    "Plan de migración de la hoja de cálculo anterior a la aplicación.",
+    "Soporte L2 y evolución continua.",
+    "Paquete de exportación para auditoría por ciclo."
+   ],
+   "copilot": "OMEGA© puede resumir el estado de un proceso, señalar excepciones y preparar el siguiente paso para aprobación, manteniendo visible el contexto de la decisión."
+  },
+  "software-factory/apis-microservices": {
+   "title": "APIs y microservicios",
+   "intro": "Servicios que conectan tus sistemas una vez y se reutilizan muchas.",
+   "problem": "Cuando cada equipo conecta lo suyo por su lado, al final nadie entiende el enredo completo. Cada aplicación nueva lo hace más grande.",
+   "whatWeDo": [
+    "Diseño basado en API con contratos explícitos y control de versiones semántico.",
+    "Autenticación, autorización y limitación de solicitudes integradas desde el principio.",
+    "Observabilidad: seguimiento, métricas, registros y alertas por servicio.",
+    "Documentación que se mantiene sincronizada con el código en ejecución.",
+    "Integraciones con SAP, sistemas internos y plataformas de terceros.",
+    "Patrones impulsados por eventos cuando el caso de uso lo exige."
+   ],
+   "useCases": [
+    "API pública para integraciones de socios con limitación de solicitudes y autenticación.",
+    "Capa de servicio interna entre SAP y aplicaciones front-end.",
+    "Integración basada en eventos con Pub/Sub o colas de mensajes.",
+    "Gestión de webhooks para integraciones SaaS.",
+    "Catálogo de servicios componible que alimenta múltiples aplicaciones internas.",
+    "API de agregación que combina SAP, CRM y datos de bases de datos detrás de un contrato."
+   ],
+   "capabilities": [
+    "REST",
+    "SOAP",
+    "GraphQL",
+    "OpenAPI",
+    "OAuth 2.0",
+    "JWT",
+    "API Gateway",
+    "Patrones de malla de servicio",
+    "Java / .NET / Node",
+    "Kafka / Pub/Sub"
+   ],
+   "deliverables": [
+    "Catálogo de servicios con contratos, responsables y SLA.",
+    "Implementación de referencia y bibliotecas compartidas para nuevos servicios.",
+    "Pila de observabilidad con tableros y rutas de alerta.",
+    "Política de versiones y retirada.",
+    "Kit de incorporación para nuevos equipos internos.",
+    "Revisión de seguridad por API y configuración segura del entorno de ejecución."
+   ],
+   "copilot": "OMEGA© ayuda a reunir información de distintos sistemas en una vista útil, explicar hallazgos y preparar acciones controladas para revisión."
+  },
+  "software-factory/evolutionary-support": {
+   "title": "Soporte y evolución",
+   "intro": "Alguien cuida lo que ya está en producción y lo sigue mejorando.",
+   "problem": "El proyecto se cierra y el sistema se queda sin dueño. Las correcciones chicas nunca llegan y la plataforma se va haciendo vieja.",
+   "whatWeDo": [
+    "Soporte L2 y L3 con niveles de servicio y responsabilidades acordadas.",
+    "Backlog continuo con correcciones prioritarias y pequeñas mejoras.",
+    "Hoja de ruta evolutiva alineada con las prioridades del negocio.",
+    "Monitoreo, alertas y revisiones post-incidente.",
+    "La documentación se mantiene sincronizada a medida que cambia la plataforma.",
+    "Refactorización de módulos riesgosos con cobertura de regresión."
+   ],
+   "useCases": [
+    "Soporte crítico de integración SAP con monitoreo y reprocesamiento.",
+    "Soporte L2/L3 para aplicaciones internas con guías de respuesta a incidentes.",
+    "Hoja de ruta funcional para un portal en producción.",
+    "Refactorización de módulos anteriores con cobertura de regresión.",
+    "Cobertura de guardia para plataformas críticas cuando el alcance contratado lo requiera.",
+    "Mejora continua del propio modelo de soporte."
+   ],
+   "capabilities": [
+    "Gestión de tickets con prácticas acordadas, incluido ITIL cuando aplique",
+    "Monitoreo",
+    "Observabilidad",
+    "Gestión de lanzamientos",
+    "Gestión de cambios",
+    "Base de conocimientos",
+    "Runbooks",
+    "Pruebas de regresión"
+   ],
+   "deliverables": [
+    "Modelo de soporte con niveles de servicio y escalamiento claros.",
+    "Reporte de servicio sobre tickets, evoluciones y salud de la plataforma.",
+    "Hoja de ruta con iniciativas priorizadas.",
+    "Documentación y manuales actualizados.",
+    "Planes de migración cuando la plataforma necesita evolucionar.",
+    "Reportes post-incidente con causa raíz y acciones correctivas."
+   ],
+   "copilot": "OMEGA© ayuda a ordenar incidentes y cambios, mostrar el contexto disponible, identificar patrones recurrentes y preparar el seguimiento para revisión del equipo."
+  },
+  "sap-integrations/on-premise": {
+   "title": "SAP On-Premise",
+   "intro": "SAP ECC y S/4HANA en tus servidores: módulos, desarrollo, mejoras y soporte.",
+   "problem": "Casi nunca se empieza de cero. Hay que mover FI, CO, SD, MM, HCM, PS o PM mientras las interfaces y los reportes siguen trabajando. Un cambio que no respeta eso se vuelve un incidente.",
+   "whatWeDo": [
+    "Trabajo funcional y técnico en ECC y S/4HANA.",
+    "Soporte a nivel de módulo: FI, CO, SD, MM, HCM, PS y PM.",
+    "Reportes, formularios, mejoras y conversiones personalizados.",
+    "Integración con sistemas internos, reportes y terceros.",
+    "Soporte de migración, pruebas de regresión y operación posterior a la puesta en marcha.",
+    "Ajuste del rendimiento y gobernanza del transporte SAP."
+   ],
+   "useCases": [
+    "Soporte a la migración a S/4HANA con pruebas de regresión en interfaces clave.",
+    "Reporte ABAP personalizado para finanzas con trazabilidad y revisión de desempeño.",
+    "Mejora (BAdI / User Exit) para extender SAP sin modificar el núcleo.",
+    "Estabilización de interfaces entre SAP y sistemas no SAP con reprocesamiento de errores.",
+    "Soporte funcional en FI, CO, SD, MM, HCM, PS y PM.",
+    "Orquestación de transporte entre DEV, QAS y PRD con registro de auditoría."
+   ],
+   "capabilities": [
+    "ECC",
+    "S/4HANA",
+    "FI",
+    "CO",
+    "SD",
+    "MM",
+    "HCM",
+    "PS",
+    "PM",
+    "ABAP",
+    "RFC",
+    "IDocs",
+    "BAPIs"
+   ],
+   "deliverables": [
+    "Diagnóstico de interfaces críticas y riesgos de módulos.",
+    "Evoluciones por módulo con controles de regresión para flujos en producción.",
+    "Desarrollo personalizado con arquitectura documentada.",
+    "Manual de pruebas de regresión para cambios importantes en SAP.",
+    "Soporte funcional y técnico L2/L3.",
+    "Gobernanza de transportes y calendario de versiones."
+   ],
+   "copilot": "OMEGA© ayuda a revisar cierres, conciliaciones, datos maestros y reportes, señala diferencias y prepara el siguiente paso para revisión."
+  },
+  "sap-integrations/sap-cloud": {
+   "title": "SAP Cloud",
+   "intro": "SuccessFactors, Ariba e IBP conectados con lo que ya tienes.",
+   "problem": "El riesgo está en la frontera: lo que pasa entre la nube y tus servidores, los datos maestros, los accesos y los reportes. Ahí hace falta un responsable.",
+   "whatWeDo": [
+    "Integraciones entre SAP Cloud y entornos locales ECC / S/4HANA.",
+    "Conectividad de SuccessFactors, Ariba e IBP con sistemas internos.",
+    "Alineación de datos maestros entre la nube y el entorno local.",
+    "Autenticación, identidad y SSO en redes corporativas y en la nube.",
+    "Reportes y gobernanza en ambos mundos.",
+    "Planificación de la migración para organizaciones que pasan del entorno local a la nube."
+   ],
+   "useCases": [
+    "Replicación validada de empleados entre SuccessFactors y SAP HCM.",
+    "Integración de compras entre Ariba y ERP con flujos de aprobación.",
+    "Intercambio bidireccional de datos de planificación entre IBP y S/4HANA.",
+    "Alineación de identidad y SSO entre la nube y el entorno local.",
+    "Generación de reportes sobre SAP Cloud y el stack corporativo local.",
+    "Monitoreo del entorno híbrido con tableros por interfaz."
+   ],
+   "capabilities": [
+    "SAP Cloud",
+    "SuccessFactors",
+    "Ariba",
+    "IBP",
+    "HCI / CPI",
+    "REST",
+    "SOAP",
+    "Entra ID / SSO",
+    "OData"
+   ],
+   "deliverables": [
+    "Arquitectura de integración entre la nube y el entorno local.",
+    "Alineación de datos maestros con reglas de validación.",
+    "Tableros operativos en la nube y los sistemas centrales.",
+    "Diseño de identidad y accesos para todos los puntos de entrada.",
+    "Manual de operación para escenarios híbridos.",
+    "SLA por interfaz y lógica de reprocesamiento."
+   ],
+   "copilot": "OMEGA© reúne el contexto necesario para responder consultas de recursos humanos, proveedores o planificación y mostrar pendientes con claridad."
+  },
+  "sap-integrations/sap-btp": {
+   "title": "SAP BTP",
+   "intro": "Extensiones, flujos y aplicaciones en SAP BTP, sin tocar el núcleo.",
+   "problem": "Modificar el núcleo de SAP sale caro y complica cada actualización. BTP permite extenderlo por fuera, siempre que alguien diseñe, proteja y vigile esas extensiones.",
+   "whatWeDo": [
+    "Extensiones BTP fuera del núcleo SAP para preservar las rutas de actualización.",
+    "Workflow Management para procesos con intervención humana.",
+    "Desarrollo CAP (Node / Java) con modelo de datos explícito e integración.",
+    "Aplicaciones Build / Apps para usuarios de negocio cuando corresponda.",
+    "Integration Suite (HCI / CPI) para conectividad gobernada.",
+    "Identidad, seguridad y auditoría alineadas con las políticas corporativas."
+   ],
+   "useCases": [
+    "Flujo de trabajo de aprobación en BTP Workflow Management conectado a S/4HANA.",
+    "Extensión side-by-side en lugar de modificar el núcleo SAP.",
+    "Interfaz personalizada en Build Apps para un equipo de negocio.",
+    "Exposición API controlada de datos SAP a través de Integration Suite.",
+    "Extensión controlada por eventos que reacciona a los cambios SAP.",
+    "Integración de nube a nube entre SaaS SAP y no SAP."
+   ],
+   "capabilities": [
+    "SAP BTP",
+    "Integration Suite",
+    "HCI / CPI",
+    "Workflow Management",
+    "CAP",
+    "Node",
+    "Java",
+    "Build / Apps",
+    "Autenticación",
+    "API Management"
+   ],
+   "deliverables": [
+    "Arquitectura de extensión BTP documentada y versionada.",
+    "Extensiones y flujos de trabajo que operan fuera del núcleo SAP.",
+    "Modelo de seguridad con mapeo de roles y registro de auditoría.",
+    "CI/CD para implementaciones BTP.",
+    "Plan de operaciones y evolución posterior a la puesta en producción.",
+    "Catálogo de extensiones side-by-side con responsables definidos."
+   ],
+   "copilot": "OMEGA© ayuda a revisar solicitudes, validar información y preparar reportes o aprobaciones con evidencia visible."
+  },
+  "sap-integrations/abap-rfc-idocs": {
+   "title": "ABAP / RFC / IDocs",
+   "intro": "ABAP, RFC, IDocs, BAPIs, SAP JCo y NetWeaver Gateway. El trabajo fino, dentro de SAP.",
+   "problem": "Muchas integraciones fallan porque nadie se hizo cargo de la capa técnica. El código sin estándares y los IDocs sin monitoreo fallan en silencio, y después aparecen como problema del negocio.",
+   "whatWeDo": [
+    "Desarrollo ABAP con estándares de rendimiento y mantenibilidad.",
+    "RFC e integraciones IDoc con monitoreo y reprocesamiento.",
+    "BAPIs y servicios llamables remotamente con contratos versionados.",
+    "Conectividad Java vía SAP JCo 2 y 3.",
+    "Servicios OData y REST expuestos a través de NetWeaver Gateway.",
+    "Mejoras personalizadas (BAdIs, User Exits) sin alterar el núcleo."
+   ],
+   "useCases": [
+    "Reporte ABAP personalizado para un proceso de negocio SAP.",
+    "Flujo de entrada/salida de IDoc con monitoreo y reprocesamiento.",
+    "Wrapper de BAPI expuesto de forma segura a aplicaciones no SAP.",
+    "Conector SAP JCo integrado en una aplicación interna Java.",
+    "Servicio OData expuesto a través de NetWeaver Gateway para un consumidor externo.",
+    "Programa de conversión para un proyecto de migración SAP."
+   ],
+   "capabilities": [
+    "ABAP",
+    "ABAP/4",
+    "Reportes",
+    "Formularios (SmartForms / Adobe)",
+    "Mejoras",
+    "Conversiones",
+    "Flujos de trabajo",
+    "RFC",
+    "IDocs",
+    "BAPIs",
+    "SAP JCo 2 / 3",
+    "NetWeaver Gateway"
+   ],
+   "deliverables": [
+    "Desarrollo ABAP con estándares, pruebas y revisión.",
+    "Tablero de monitoreo de IDocs con alertas y reprocesamiento.",
+    "BAPIs y servicios con contratos y política de versiones.",
+    "Conectividad Java reutilizable entre aplicaciones internas.",
+    "Endpoints OData / REST expuestos mediante NetWeaver Gateway.",
+    "Reporte de revisión y corrección del rendimiento."
+   ],
+   "copilot": "OMEGA© ayuda a entender el estado de los intercambios con SAP, señalar errores y preparar el seguimiento para el equipo responsable."
+  },
+  "sap-integrations/middleware": {
+   "title": "Middleware empresarial",
+   "intro": "Boomi, HCI/CPI, PI/PO, IBM WebSphere y MQ, con alguien que los vigile.",
+   "problem": "Un script por aquí y otro por allá hacen que nadie sepa qué se rompe con cada cambio. Con un middleware vigilado se ve qué pasó, dónde se atoró y cómo se vuelve a mandar.",
+   "whatWeDo": [
+    "Diseño e implementación de integración con contratos explícitos.",
+    "Monitoreo operativo de interfaces críticas con alertas.",
+    "Lógica de manejo y reprocesamiento de errores por interfaz.",
+    "Optimización de rendimiento y capacidad de procesamiento.",
+    "Documentación y registro de auditoría por interfaz.",
+    "Migración de integraciones frágiles punto a punto a middleware gobernado."
+   ],
+   "useCases": [
+    "Sincronización de pedidos entre SAP y CRM con conciliación.",
+    "Ciclo recurrente entre SAP y el proveedor de nómina con registro para auditoría.",
+    "Sincronización de precios e inventario entre el ERP y el comercio electrónico.",
+    "Patrón de API Gateway para modernizar sistemas anteriores.",
+    "Monitoreo centralizado de docenas de interfaces frágiles.",
+    "Flujo impulsado por eventos entre SAP y una plataforma de socio SaaS."
+   ],
+   "capabilities": [
+    "Boomi",
+    "SAP HCI / CPI",
+    "SAP PI / PO",
+    "IBM WebSphere",
+    "IBM MQ",
+    "Message Broker",
+    "REST",
+    "SOAP",
+    "Java Open Source",
+    "API Management"
+   ],
+   "deliverables": [
+    "Diagrama de arquitectura de integración con responsables y SLA.",
+    "Tablero de monitoreo para todas las interfaces críticas.",
+    "Manual de reprocesamiento para modos de falla comunes.",
+    "Contratos de integración versionados con consumidores.",
+    "Manual de operación y plan de rotación de guardias.",
+    "Backlog de migración para integraciones frágiles punto a punto."
+   ],
+   "copilot": "OMEGA© ayuda a identificar mensajes pendientes, explicar incidencias y preparar acciones de seguimiento sujetas a revisión."
+  },
+  "sap-integrations/third-party": {
+   "title": "Sistemas de terceros",
+   "intro": "CRM, bancos, nómina, tiendas en línea y sistemas viejos, conectados con SAP.",
+   "problem": "Lo que rodea a SAP trae la mayor parte de la complicación: archivos, formatos propios y mañas de sistemas viejos. Sin acuerdos claros, cada cambio ajeno se vuelve problema tuyo.",
+   "whatWeDo": [
+    "Integración con CRM, bancos, sistemas de nómina, comercio electrónico y sistemas anteriores.",
+    "Conectividad basada en archivos, basada en API y basada en eventos.",
+    "Reglas de conciliación y validación por integración.",
+    "Contratos versionados para evitar que los cambios rompan los sistemas consumidores.",
+    "Monitoreo y alertas por interfaz.",
+    "Planes de retiro para integraciones anteriores."
+   ],
+   "useCases": [
+    "Sincronización de datos maestros de clientes entre CRM y ERP.",
+    "Carga de estados de cuenta del banco, ya conciliados.",
+    "Integración del proveedor de nómina con datos maestros de recursos humanos.",
+    "Flujo de pedidos entre la plataforma de comercio electrónico y el ERP.",
+    "Exposición mediante API de un mainframe anterior para nuevas aplicaciones.",
+    "Flujo del socio EDI con lógica de reprocesamiento."
+   ],
+   "capabilities": [
+    "REST",
+    "SOAP",
+    "SFTP / intercambio de archivos",
+    "Transmisión de eventos",
+    "Webhooks",
+    "OAuth 2.0",
+    "API Gateway",
+    "Registro de esquemas",
+    "EDI"
+   ],
+   "deliverables": [
+    "Mapa de integración entre SAP y sistemas externos.",
+    "Reglas de conciliación, validación y contrato por interfaz.",
+    "Monitoreo con alertas y lógica de reprocesamiento.",
+    "Plan de migración cuando las integraciones anteriores necesiten evolucionar.",
+    "Traspaso de operaciones a equipos de soporte.",
+    "Plan de retiro de integraciones retiradas."
+   ],
+   "copilot": "OMEGA© reúne contexto entre SAP y otras plataformas para comparar información, explicar diferencias y apoyar una decisión."
+  },
+  "sap-integrations/successfactors": {
+   "title": "SAP SuccessFactors",
+   "intro": "Employee Central, organización, ausencias y plantilla, conectados con nómina y finanzas.",
+   "problem": "SuccessFactors no trabaja solo: alimenta finanzas, nómina y reportes. Lo que falla casi nunca es la pantalla. Son las integraciones y los datos maestros, que se van desajustando sin avisar.",
+   "whatWeDo": [
+    "Configuración de Employee Central y diseño de datos maestros.",
+    "Reportes de plantilla, ausencias y estructura organizativa.",
+    "Integración con SAP HCM, nómina, finanzas y sistemas internos.",
+    "Identidad y alineación SSO en todo el ecosistema de recursos humanos.",
+    "Tableros operativos y consultas asistidas para equipos de recursos humanos.",
+    "Distribución del catálogo de puestos y funciones a sistemas dependientes."
+   ],
+   "useCases": [
+    "Tablero de plantilla con trazabilidad hasta Employee Central.",
+    "Validación de datos maestros entre SuccessFactors y SAP HCM.",
+    "Visibilidad de la estructura organizacional en múltiples unidades de negocios.",
+    "Distribución del catálogo de puestos y funciones a sistemas dependientes.",
+    "Analítica de recursos humanos consumida por OMEGA© para consultas asistidas.",
+    "Integración del ciclo de vida del empleado entre los sistemas de contratación y retiro."
+   ],
+   "capabilities": [
+    "SuccessFactors Employee Central",
+    "OData API",
+    "Datos maestros",
+    "HCI / CPI",
+    "Reportes",
+    "Flujos de trabajo",
+    "SSO / SAML",
+    "Gestión de posiciones"
+   ],
+   "deliverables": [
+    "Módulos Employee Central configurados con reglas documentadas.",
+    "Integración con SAP HCM y sistemas posteriores.",
+    "Diccionario de datos maestros y reglas de validación.",
+    "Tableros operativos de recursos humanos y reportes asistidos.",
+    "Manual de operaciones para equipos de soporte de recursos humanos.",
+    "Reporte trazable de cambios en los datos maestros para revisión de auditoría."
+   ],
+   "copilot": "OMEGA© ayuda a responder consultas de recursos humanos, resumir pendientes y preparar solicitudes para revisión por la persona responsable."
+  },
+  "sap-integrations/sap-hcm": {
+   "title": "SAP HCM On-Premise",
+   "intro": "Personal, organización, tiempos y ausencias en SAP HCM, de la mano con nómina y finanzas.",
+   "problem": "HCM junta años de ajustes, infotipos modificados y reglas de cada país. Antes de mover algo hay que saber por qué está así.",
+   "whatWeDo": [
+    "Evoluciones funcionales y técnicas de HCM.",
+    "Reglas de higiene y validación de datos maestros.",
+    "Flujos de trabajo para cambios organizacionales, ausencias y aprobaciones.",
+    "Integración con nómina, finanzas y reportes posteriores.",
+    "Planificación de la ruta de migración hacia SuccessFactors cuando sea relevante.",
+    "Alineación del centro de costos, puestos y jerarquía organizativa con finanzas."
+   ],
+   "useCases": [
+    "Reporte de empleados activos por departamento y centro de costos.",
+    "Reportes de ausencias y evaluación de tiempos para operaciones.",
+    "Validación de centro de costos/posición contra datos maestros de finanzas.",
+    "Exportación de la jerarquía de responsables a sistemas de identidad y acceso.",
+    "Reporte operativo de recursos humanos consumido por OMEGA©.",
+    "Hoja de ruta de migración por fases de SAP HCM a SuccessFactors."
+   ],
+   "capabilities": [
+    "SAP HCM",
+    "Administración de personal",
+    "Gestión organizativa",
+    "Tiempos",
+    "Ausencias",
+    "Infotipos",
+    "Flujos de trabajo",
+    "ABAP HR",
+    "Integración de nómina"
+   ],
+   "deliverables": [
+    "Evoluciones de HCM con controles de regresión para ciclos de nómina.",
+    "Reglas de validación de datos maestros y reportes de excepciones.",
+    "Flujos de trabajo para ausencias y cambios organizacionales.",
+    "Integración con sistemas posteriores y generación de reportes.",
+    "Plan de migración hacia SuccessFactors cuando corresponda.",
+    "Reporte de alineación de centros de costos entre HCM y finanzas."
+   ],
+   "copilot": "OMEGA© ayuda a entender información de plantilla, ausencias y organización sin exigir al usuario conocer la estructura técnica del sistema."
+  },
+  "cloud-data/aws": {
+   "title": "AWS",
+   "intro": "Diagnóstico, migración de SAP, modernización, continuidad, operación y control del gasto en AWS.",
+   "problem": "El gasto en AWS crece cuando nadie es dueño de cada ambiente. Se arregla con responsables, presupuestos y límites claros desde el diseño.",
+   "whatWeDo": [
+    "Sitios estáticos con S3 + CloudFront y reglas de caché explícitas.",
+    "API serverless con API Gateway + Lambda para endpoints ligeros.",
+    "Correo electrónico transaccional con SES para formularios y notificaciones.",
+    "Persistencia con RDS o DynamoDB según el caso de uso.",
+    "Aislamiento por entorno con cuentas, IAM y políticas explícitas.",
+    "Observabilidad y seguimiento operativo con CloudWatch."
+   ],
+   "useCases": [
+    "Sitio web estático corporativo en S3 + CloudFront con reglas de caché CDN.",
+    "Envío de formulario de contacto a API Gateway + Lambda + SES.",
+    "API de integración ligera para un sistema empresarial interno.",
+    "Captura de leads almacenada en DynamoDB o RDS con campos de auditoría.",
+    "Distribución segura de recursos mediante CloudFront con autenticación.",
+    "Flujo de trabajo sin servidor para reportes o notificaciones nocturnos."
+   ],
+   "capabilities": [
+    "S3 + CloudFront",
+    "API Gateway",
+    "Lambda",
+    "SES",
+    "RDS",
+    "DynamoDB",
+    "CloudWatch",
+    "IAM",
+    "CloudFormation / Terraform",
+    "AWS Step Functions"
+   ],
+   "deliverables": [
+    "Diagramas de arquitectura de referencia por entorno.",
+    "Automatización de implementación (IaC) y CI/CD.",
+    "Pila de observabilidad: registros, métricas y alertas.",
+    "Modelo de costos con presupuestos y alarmas por entorno.",
+    "Manual de operación para respuesta a incidentes.",
+    "Línea base de seguridad alineada con las políticas corporativas."
+   ],
+   "copilot": "En operaciones sobre AWS, OMEGA© ayuda a reunir alertas y contexto, explicar qué requiere atención y preparar el seguimiento para aprobación."
+  },
+  "cloud-data/azure": {
+   "title": "Azure",
+   "intro": "Aplicaciones, datos e identidad de tu empresa en Azure, con el gasto y los accesos bajo control.",
+   "problem": "Si nadie es dueño de la plataforma, crecen los recursos, los accesos y la factura. Hacen falta responsables, reglas de seguridad y un tope de gasto.",
+   "whatWeDo": [
+    "Aplicaciones corporativas en App Service y Azure Functions.",
+    "Integración de identidad con Entra ID y acceso basado en grupos.",
+    "Servicios de datos en Azure SQL, Data Lake y Synapse.",
+    "Integración con API internas, SAP y sistemas anteriores.",
+    "Gobernanza, líneas base de seguridad y control de costos por entorno.",
+    "Tableros operativos para el tenant corporativo de Azure."
+   ],
+   "useCases": [
+    "Aplicación empresarial interna en App Service integrada con Entra ID.",
+    "Capa de reportes en Azure SQL con acceso basado en roles.",
+    "Data Lake / Synapse para análisis operativos en todas las áreas de negocio.",
+    "Azure Functions para flujos de trabajo serverless activados por eventos.",
+    "Capa de integración entre SAP, CRM y aplicaciones internas.",
+    "Tablero ejecutivo alimentado con datos gobernados en Azure."
+   ],
+   "capabilities": [
+    "App Service",
+    "Azure Functions",
+    "Azure SQL",
+    "Data Lake",
+    "Synapse",
+    "Entra ID",
+    "Azure DevOps",
+    "Key Vault",
+    "API Management"
+   ],
+   "deliverables": [
+    "Arquitectura alineada con el gobierno corporativo y la seguridad.",
+    "Modelo de identidad y diseño de acceso basado en grupos.",
+    "Automatización de implementación y CI/CD.",
+    "Tableros de costos con presupuestos y alertas.",
+    "Manual de operación para las cargas de trabajo corporativas.",
+    "Política por entorno y línea base de seguridad."
+   ],
+   "copilot": "En entornos Azure, OMEGA© ayuda a responder preguntas operativas, resumir evidencia y preparar acciones sin perder el control de acceso."
+  },
+  "cloud-data/gcp": {
+   "title": "Google Cloud (GCP)",
+   "intro": "Datos, análisis y servicios en Google Cloud, conectados con tu operación.",
+   "problem": "BigQuery contesta rápido. Si los datos llegan sin conciliar, contesta rápido con cifras dudosas.",
+   "whatWeDo": [
+    "Arquitectura analítica en BigQuery con conciliación y gobernanza.",
+    "Servicios administrados (Cloud Run, Pub/Sub) para implementaciones ligeras.",
+    "Flujos de datos por eventos en Dataflow.",
+    "Reportes y visualización a través de Looker Studio.",
+    "Integración con fuentes operativas e identidad.",
+    "Gobernanza de costos para cargas de trabajo de análisis."
+   ],
+   "useCases": [
+    "Capa de reportes en BigQuery sobre fuentes operativas.",
+    "Microservicios en Cloud Run para API empresariales ligeras.",
+    "Pipeline de eventos en Pub/Sub desde el ERP hacia analítica.",
+    "Ingesta batch y streaming mediante Dataflow.",
+    "Tableros de análisis ejecutivos respaldados por BigQuery.",
+    "Reportes de Looker Studio con trazabilidad hasta los eventos de origen."
+   ],
+   "capabilities": [
+    "BigQuery",
+    "Cloud Run",
+    "Pub/Sub",
+    "Dataflow",
+    "Looker Studio",
+    "IAM",
+    "Workload Identity",
+    "Cloud Storage"
+   ],
+   "deliverables": [
+    "Modelo de datos en BigQuery con reglas de conciliación y calidad.",
+    "Pipelines con monitoreo y reprocesamiento.",
+    "Tableros de Looker Studio con trazabilidad.",
+    "Modelo de identidad y acceso alineado con las políticas corporativas.",
+    "Tableros de costos y gobernanza.",
+    "Capa analítica documentada con linaje hasta la fuente."
+   ],
+   "copilot": "OMEGA© ayuda al equipo directivo a revisar información operativa y analítica, entender cambios y decidir con evidencia."
+  },
+  "cloud-data/databases": {
+   "title": "Bases de datos empresariales",
+   "intro": "SQL Server, Oracle, PostgreSQL, MySQL, DB2, Sybase y SAP HANA: modelo, migración y reportes.",
+   "problem": "Las bases de datos parecen estar bien hasta que toca migrarlas, conciliarlas o sacar de ahí un reporte serio. Entonces salen los huecos y los duplicados.",
+   "whatWeDo": [
+    "Modelado y diseño optimizados para rendimiento y coherencia.",
+    "Migraciones entre motores empresariales con pruebas de regresión.",
+    "Integración con sistemas SAP y no SAP.",
+    "Reportes conectados a los datos de origen, no a extractos manuales.",
+    "Validaciones de calidad y conciliación entre fuentes.",
+    "Revisión de rendimiento y estrategia de indexación."
+   ],
+   "useCases": [
+    "Base de datos de reportes modelada para el consumo entre sistemas.",
+    "Data mart operativo alimentado por SAP y sistemas de terceros.",
+    "Validación de la calidad de los datos entre la base de datos de origen y los reportes.",
+    "Migración de una base de datos local a un motor administrado en la nube.",
+    "Verificaciones de coherencia de los datos maestros en todos los sistemas empresariales.",
+    "Fuente de conocimiento respaldada por base de datos para OMEGA©."
+   ],
+   "capabilities": [
+    "MS SQL Server",
+    "Oracle 11g+",
+    "MySQL",
+    "PostgreSQL",
+    "Sybase",
+    "DB2",
+    "SAP HANA",
+    "Snowflake",
+    "BigQuery",
+    "T-SQL",
+    "PL/SQL"
+   ],
+   "deliverables": [
+    "Modelo de base de datos documentado con relaciones y restricciones.",
+    "Plan de migración con pruebas de regresión y ruta de reversión.",
+    "Reglas de validación de calidad y reportes de excepciones.",
+    "Reportes conectados a la fuente con trazabilidad.",
+    "Manual de operación para copias de seguridad, recuperación y ajuste.",
+    "Línea base de rendimiento y recomendaciones de indexación."
+   ],
+   "copilot": "OMEGA© ayuda a responder preguntas sobre información corporativa, señalar discrepancias y conservar el contexto revisado."
+  },
+  "cloud-data/data-pipelines": {
+   "title": "Canalizaciones de datos",
+   "intro": "Datos que llegan solos, revisados y a tiempo. Sin procesos que solo entiende una persona.",
+   "problem": "Un proceso de datos hecho como favor funciona hasta que se va quien lo hizo. Después nadie sabe qué hace, a qué hora corre ni por qué falló.",
+   "whatWeDo": [
+    "Ingestión confiable de sistemas fuente operativos.",
+    "Transformaciones versionadas registradas en el control de código fuente.",
+    "Arquitectura en capas Bronze / Silver / Gold.",
+    "Validaciones de calidad con alertas antes de que fluyan datos incorrectos.",
+    "Catálogo de fuentes, dependencias y linaje.",
+    "Reprocesamiento controlado para recuperación de fallas."
+   ],
+   "useCases": [
+    "Datos del ERP en una capa de reportes Bronze, Silver y Gold.",
+    "Pipeline de validación de datos de recursos humanos con reportes de excepciones.",
+    "Pipeline de conciliación financiera con actualización diaria.",
+    "Actualización de datos operativos que alimentan los tableros de todos los sistemas.",
+    "Controles de calidad que condicionan la publicación de reportes posteriores.",
+    "Datos listos para OMEGA©, con camino hasta la fuente."
+   ],
+   "capabilities": [
+    "ETL / ELT",
+    "Streaming",
+    "Batch",
+    "Patrones de dbt",
+    "Patrones de Airflow / Dagster",
+    "Calidad de datos",
+    "Linaje",
+    "Bronze / Silver / Gold"
+   ],
+   "deliverables": [
+    "Arquitectura de pipelines con dependencias documentadas.",
+    "Reglas de calidad con rutas de alerta por fuente.",
+    "Mapa de linaje desde el sistema fuente hasta el reporte final.",
+    "Manual de reprocesamiento para fallas comunes.",
+    "Plan de traspaso de operaciones y rotación de guardias.",
+    "Catálogo de pipelines con responsables por capa."
+   ],
+   "copilot": "OMEGA© ayuda a explicar por qué cambió una cifra, muestra la evidencia disponible y señala qué debe revisarse."
+  },
+  "cloud-data/reporting": {
+   "title": "Reportes trazables",
+   "intro": "Reportes donde cada cifra se puede seguir hasta el documento de donde salió.",
+   "problem": "Cada equipo arma su reporte a su manera y la dirección recibe números distintos para la misma pregunta. Otro tablero encima no lo resuelve.",
+   "whatWeDo": [
+    "Capa semántica común alineada entre áreas de negocio.",
+    "Tableros ejecutivos y operativos conectados a la capa semántica.",
+    "Reglas de validación y conciliación de fuentes.",
+    "Trazabilidad desde KPI hasta el evento de origen.",
+    "Gobernanza de datos por dominio.",
+    "Estrategia de actualización alineada con la cadencia operativa."
+   ],
+   "useCases": [
+    "Tablero financiero con margen, flujo de efectivo y variación.",
+    "Reportes de personal de recursos humanos vinculados a datos maestros validados.",
+    "Seguimiento del desempeño de las operaciones con tiempos de ciclo y SLA.",
+    "Paquete de reportes para el consejo directivo con trazabilidad por cifra.",
+    "Paquete de reportes con evidencia de origen para revisión de auditoría.",
+    "Reportes preparados por OMEGA©, con sus fuentes."
+   ],
+   "capabilities": [
+    "Power BI",
+    "Tableau",
+    "Looker Studio",
+    "Capa semántica",
+    "Gobernanza de datos",
+    "Linaje",
+    "Catálogo de KPI"
+   ],
+   "deliverables": [
+    "Capa semántica documentada que cubre áreas comerciales principales.",
+    "Tableros ejecutivos alineados a la capa semántica.",
+    "Reportes de conciliación entre fuentes.",
+    "Trazabilidad desde cada KPI hasta sus datos de origen.",
+    "Política de gobernanza y mapa de responsables.",
+    "Acuerdos de actualización y SLA por reporte."
+   ],
+   "copilot": "OMEGA© ayuda a interpretar indicadores con las definiciones acordadas, explicar variaciones y preparar resúmenes para decisión."
+  },
+  "enterprise-ai/generative-ai": {
+   "title": "IA generativa",
+   "intro": "Respuestas sacadas de tus propios documentos, con la fuente a la vista y los permisos de cada quien.",
+   "problem": "Una inteligencia artificial sin fuentes contesta muy bien, aunque esté equivocada. Lo que la hace útil son tus datos y la cita de dónde salió cada cosa.",
+   "whatWeDo": [
+    "RAG corporativo sobre documentos privados, políticas y datos estructurados.",
+    "Respuestas con citas y trazabilidad hasta la fuente.",
+    "Controles de acceso por rol y permisos a nivel de documento.",
+    "Implementación en nube privada, VPC o local según sea necesario.",
+    "Evaluación continua de la calidad de las respuestas con retroalimentación constante.",
+    "Búsqueda vectorial optimizada para corpus de documentos empresariales."
+   ],
+   "useCases": [
+    "Asistente de conocimiento interno basado en políticas y manuales.",
+    "Búsqueda de documentación en catálogos de productos y SOP.",
+    "Asistente para consultores basado en metodología y proyectos de referencia.",
+    "Asistente de atención al cliente basado en conocimiento del producto.",
+    "Asistente de cumplimiento que responde preguntas sobre políticas con citas.",
+    "Preguntas y respuestas específicas del dominio sobre datos privados estructurados y no estructurados."
+   ],
+   "capabilities": [
+    "LLMs",
+    "RAG",
+    "Búsqueda vectorial",
+    "Citas",
+    "Permisos por rol",
+    "Banco de evaluación",
+    "Ingeniería de prompts",
+    "Implementación privada"
+   ],
+   "deliverables": [
+    "Arquitectura RAG con fuentes de datos documentadas.",
+    "Pipeline de recuperación con controles de calidad.",
+    "Modelo de permisos alineado con las políticas corporativas.",
+    "Banco de evaluación con pruebas de regresión.",
+    "Manual de operación y cadencia de actualización.",
+    "Patrón de cita y especificación de formato de respuesta."
+   ],
+   "copilot": "OMEGA© responde preguntas, resume evidencia y prepara documentos o siguientes pasos para revisión y aprobación."
+  },
+  "enterprise-ai/machine-learning": {
+   "title": "Aprendizaje automático",
+   "intro": "Modelos que pronostican, clasifican y avisan cuando algo no cuadra, vigilados en producción.",
+   "problem": "Un modelo que funciona en la prueba rara vez sobrevive solo en producción. Sin vigilancia ni responsable, empieza a equivocarse y nadie se entera.",
+   "whatWeDo": [
+    "Modelos de predicción, clasificación y detección de anomalías.",
+    "Pipelines de características alineados con el linaje de los datos de origen.",
+    "Monitoreo del desempeño del modelo y deriva de datos en producción.",
+    "Evaluación continua con desencadenantes de reentrenamiento.",
+    "Propiedad clara y manual de operación por modelo.",
+    "Evaluación frente a KPIs empresariales, no solo métricas estadísticas."
+   ],
+   "useCases": [
+    "Modelo de pronóstico de ventas vinculado a los datos CRM y ERP.",
+    "Proyección de flujo de efectivo con detección de anomalías.",
+    "Pronóstico de clientes que pueden irse, con el historial del CRM.",
+    "Clasificación de incidentes operativos para el enrutamiento de soporte.",
+    "Detección de anomalías de datos maestros en fuentes empresariales.",
+    "Modelo de control de calidad basado en datos de producción."
+   ],
+   "capabilities": [
+    "Python",
+    "Scikit-learn",
+    "PyTorch",
+    "MLflow",
+    "Feature stores",
+    "Monitoreo de modelos",
+    "Evaluación continua",
+    "Detección de deriva de datos"
+   ],
+   "deliverables": [
+    "Modelo documentado con supuestos y comportamiento esperado.",
+    "Pipeline de características integrado con los sistemas fuente.",
+    "Tablero de seguimiento del modelo con alertas.",
+    "Proceso de reentrenamiento y flujo de aprobación.",
+    "Manual de operación y plan de rollback.",
+    "Reporte de evaluación frente a KPI de negocio."
+   ],
+   "copilot": "OMEGA© presenta predicciones junto con su contexto, señala riesgos y ayuda a comparar opciones antes de decidir."
+  },
+  "enterprise-ai/intelligent-automation": {
+   "title": "Automatización inteligente",
+   "intro": "La inteligencia artificial prepara el trabajo repetido. Una persona lo revisa y decide.",
+   "problem": "Automatizar todo es arriesgado cuando el proceso pide criterio. Aquí la inteligencia artificial prepara, revisa y propone. Decide una persona.",
+   "whatWeDo": [
+    "Conciliaciones y validaciones recurrentes elaboradas por el asistente.",
+    "Reportes redactados por la IA y aprobados por una persona.",
+    "Pasos donde una persona revisa antes de seguir.",
+    "Registro de auditoría de quién aprobó qué y cuándo.",
+    "Integración con los sistemas fuente y flujos de aprobación.",
+    "Motor de notificaciones conectado a alertas operativas."
+   ],
+   "useCases": [
+    "Flujo de conciliación con clasificación de excepciones asistida.",
+    "Generación de reportes recurrentes con validación humana.",
+    "Flujo de trabajo de incorporación con revisión de documentos asistida.",
+    "Control de aprobación de asientos financieros con registro de auditoría.",
+    "Motor de notificaciones conectado a alertas operativas.",
+    "Clasificación de tickets y enrutamiento de tickets al equipo correcto."
+   ],
+   "capabilities": [
+    "Intervención humana",
+    "Motores de flujo de trabajo",
+    "Flujos de aprobación",
+    "Registro de auditoría",
+    "RAG",
+    "Soporte para decisiones de ML",
+    "Orquestación de notificaciones"
+   ],
+   "deliverables": [
+    "Mapa de automatización con puntos de control humanos por proceso.",
+    "Registro de auditoría con usuario, acción, fuente y resultado.",
+    "Tableros operativos que muestran la actividad asistida.",
+    "Ruta de reversión para cualquier paso automatizado.",
+    "Traspaso de operaciones y gobernanza.",
+    "Tablero de KPI por flujo."
+   ],
+   "copilot": "OMEGA© es el lugar natural para la automatización asistida: prepara la acción, muestra la evidencia y espera la aprobación humana."
+  },
+  "enterprise-ai/internal-assistants": {
+   "title": "Asistentes internos",
+   "intro": "Asistentes que contestan con tus políticas, manuales y documentos. No con lo que hay en internet.",
+   "problem": "Las preguntas de adentro se atoran porque la respuesta está en la cabeza de alguien o en un documento viejo.",
+   "whatWeDo": [
+    "Asistentes en documentación interna, políticas y manuales.",
+    "Asistentes de incorporación para nuevos analistas, consultores u operadores.",
+    "Búsqueda de conocimiento corporativo con citas.",
+    "Controles de acceso por rol y por documento.",
+    "Retroalimentación constante para mejorar el contenido.",
+    "Integración con tickets y mesa de ayuda para la respuesta de primera línea."
+   ],
+   "useCases": [
+    "Asistente de onboarding de nuevos consultores sobre metodología.",
+    "Asistente de mesa de ayuda basado en base de conocimientos.",
+    "Asistente de preguntas y respuestas sobre procedimientos corporativos.",
+    "Asistente de proyectos basado en repositorios de proyectos anteriores.",
+    "Asistente de cumplimiento de procesos regulados.",
+    "Asistente de ingeniería en convenciones de código y documentos de arquitectura."
+   ],
+   "capabilities": [
+    "RAG",
+    "Búsqueda vectorial",
+    "Filtros de permisos",
+    "Ingestión de documentos",
+    "Citas",
+    "Captura de feedback",
+    "Integración con mesa de ayuda"
+   ],
+   "deliverables": [
+    "Asistente implementado con un pipeline de ingesta documentado.",
+    "Modelo de permisos alineado con las ACL corporativas.",
+    "Banco de pruebas de calidad y evaluación.",
+    "Retroalimentación constante para mejorar la calidad del corpus.",
+    "Manual de operación y cadencia de actualización.",
+    "Tablero de métricas de adopción."
+   ],
+   "copilot": "OMEGA© responde consultas internas, resume información y prepara acciones de seguimiento cuando el proceso requiere algo más que una respuesta."
+  },
+  "enterprise-ai/operational-copilots": {
+   "title": "Agentes de Decisión IA",
+   "intro": "Agentes que juntan la información, comparan salidas y preparan el siguiente paso para que alguien decida.",
+   "problem": "Una respuesta suelta no alcanza cuando el equipo necesita entender qué pasó, comparar salidas y decidir qué sigue.",
+   "whatWeDo": [
+    "Reunir el contexto relevante para una consulta o decisión.",
+    "Señalar diferencias, excepciones y riesgos que requieren atención.",
+    "Preparar respuestas y reportes con evidencia para revisión.",
+    "Organizar alternativas y criterios antes de decidir.",
+    "Preparar acciones sensibles para aprobación humana.",
+    "Conservar el contexto, la decisión y el resultado para seguimiento."
+   ],
+   "useCases": [
+    "Agente de finanzas para conciliaciones, escenarios y análisis de variaciones.",
+    "Agente de talento para plantilla, riesgo, ausencias y datos maestros.",
+    "Agente de operaciones para estado, investigación de incidentes y alertas.",
+    "Agente ejecutivo para respuestas, escenarios y evidencia para dirección.",
+    "Agente de auditoría para recuperar evidencia e historial de decisiones.",
+    "Agente de compras para analizar proveedores, riesgo y gasto."
+   ],
+   "capabilities": [
+    "Contexto operativo",
+    "Evidencia verificable",
+    "Señales y excepciones",
+    "Opciones comparables",
+    "Reportes para revisión",
+    "Aprobación humana",
+    "Seguimiento trazable",
+    "Acceso controlado"
+   ],
+   "deliverables": [
+    "Sistema de agentes con alcance a uno o más procesos de negocio.",
+    "Matriz de acceso y responsabilidades acordada.",
+    "Criterios de validación alineados con el negocio.",
+    "Registro de decisiones y resultados según el alcance.",
+    "Guía de operación y plan de evolución.",
+    "Tablero de adopción y uso cuando forme parte del alcance."
+   ],
+   "copilot": "OMEGA© convierte información dispersa en evidencia, escenarios y acciones controladas para que el equipo decida con claridad."
+  },
+  "industrias/finance": {
+   "title": "Finanzas",
+   "intro": "Cierres, conciliaciones y variaciones que se explican con el documento en la mano.",
+   "problem": "El cierre depende de un Excel, las partidas aparecen tarde y cada equipo hace su propio reporte. La dirección recibe cifras distintas para la misma pregunta. Un Excel más grande no lo arregla.",
+   "whatWeDo": [
+    "Cierres mensuales asistidos con validaciones automáticas.",
+    "Conciliaciones entre SAP FI, bancos y sistemas de terceros.",
+    "Explicación de variaciones con trazabilidad hasta los datos de origen.",
+    "Validación de partidas y reportes antes de su publicación.",
+    "Evidencia de origen y registros de actividad exportables para revisión de auditoría.",
+    "Flujo de efectivo y margen por producto y por unidad."
+   ],
+   "useCases": [
+    "Cierre mensual con controles de validación automatizados.",
+    "Pronóstico de flujo de efectivo con datos del ERP y del banco.",
+    "Variaciones explicadas con el documento de origen.",
+    "Respuestas de auditoría con evidencia y aprobaciones adjuntas.",
+    "Análisis de márgenes entre productos y unidades de negocio.",
+    "Conciliaciones entre SAP FI, bancos y sistemas de terceros."
+   ],
+   "capabilities": [
+    "SAP FI",
+    "SAP CO",
+    "Integraciones bancarias",
+    "Reportes",
+    "Reglas de conciliación",
+    "Flujos de trabajo de aprobación",
+    "EBITDA",
+    "Flujo de efectivo",
+    "Margen"
+   ],
+   "deliverables": [
+    "Tablero de cierre de ciclo con avances y excepciones.",
+    "Reportes de conciliación con trazabilidad.",
+    "Borradores de explicación de variaciones listos para su revisión.",
+    "Biblioteca de reglas de validación alineada con la política financiera.",
+    "Registro de actividad trazable por ciclo para revisión de auditoría.",
+    "Tableros de flujo de efectivo y margen."
+   ],
+   "copilot": "OMEGA© puede apoyar consultas financieras, identificar partidas sin conciliar y preparar borradores de variaciones con trazabilidad y aprobación previa a cualquier acción."
+  },
+  "industrias/operations": {
+   "title": "Operaciones",
+   "intro": "Cómo va cada proceso, qué está por atorarse y a quién le toca.",
+   "problem": "El estado de la operación está repartido en varios sistemas y las alertas llegan por correo. Cuando alguien junta todo, el problema ya creció.",
+   "whatWeDo": [
+    "Monitoreo del estado actual de los procesos críticos acordados.",
+    "Alertas basadas en reglas de negocio antes de que los problemas se intensifiquen.",
+    "Integración entre sistemas operativos y de soporte.",
+    "Automatización de tareas operativas repetitivas con validación humana.",
+    "Guías de respuesta a incidentes con registro de auditoría.",
+    "Análisis del tiempo de ciclo para detectar cuellos de botella de forma temprana."
+   ],
+   "useCases": [
+    "Estado del proceso en múltiples sistemas operativos.",
+    "Detección de cuellos de botella con análisis de tiempo de ciclo.",
+    "Seguimiento de inventarios y logística.",
+    "Enrutamiento de alertas operativas conectado a reglas de negocio.",
+    "Investigación de incidentes a través de registros y eventos de origen.",
+    "Tableros de actualización operativa diaria para equipos de operaciones."
+   ],
+   "capabilities": [
+    "Sistemas operativos",
+    "ERP",
+    "API internas",
+    "Alertas",
+    "Motores de flujo de trabajo",
+    "Monitoreo",
+    "Logística",
+    "Control de inventario"
+   ],
+   "deliverables": [
+    "Tableros operativos del estado actual con acceso basado en roles.",
+    "Configuración de alertas alineada con la tolerancia operativa.",
+    "Mapa de automatización con puntos de control humanos.",
+    "Guías de incidentes y plantilla post-mortem.",
+    "Registro de actividad por proceso crítico.",
+    "Análisis de cuellos de botella y tiempos de ciclo."
+   ],
+   "copilot": "OMEGA© puede presentar el estado operativo actual, la última ejecución correcta y el contexto de error, y preparar acciones para aprobación del operador."
+  },
+  "industrias/hr-payroll": {
+   "title": "recursos humanos / Nómina",
+   "intro": "Plantilla, ausencias, organización y datos de personal que cuadran entre SAP HCM y SuccessFactors.",
+   "problem": "Los datos de la gente están en SAP HCM, en SuccessFactors y en hojas de cálculo. Cada consulta se revisa a mano, y las diferencias aparecen en la nómina o en la auditoría.",
+   "whatWeDo": [
+    "Reportes de personal por unidad, sitio y puesto.",
+    "Consultas asistidas sobre SAP HCM y SuccessFactors.",
+    "Seguimiento de ausencias, vacaciones y organización.",
+    "Flujos de trabajo de validación y aprobación de datos maestros.",
+    "Registro de actividad de cada cambio de datos maestros.",
+    "Nómina conectada con finanzas y reportes."
+   ],
+   "useCases": [
+    "Reporte de plantilla por unidad de negocio y centro de costos.",
+    "Seguimiento de ausencias y vacaciones con validaciones.",
+    "Visibilidad de la estructura organizacional para la dirección.",
+    "Validación de datos maestros en HCM y SuccessFactors.",
+    "Nómina conectada con finanzas y reportes.",
+    "Consultas de recursos humanos asistidas con OMEGA©."
+   ],
+   "capabilities": [
+    "SAP HCM",
+    "SuccessFactors",
+    "Datos maestros",
+    "Flujos de trabajo",
+    "Reportes",
+    "Identidad / SSO",
+    "Gestión de posiciones",
+    "Alineación de centros de costos"
+   ],
+   "deliverables": [
+    "Tableros de personal y organizacionales.",
+    "Reglas de validación de datos maestros y reportes de excepciones.",
+    "Flujos de trabajo de aprobación de cambios organizacionales.",
+    "Registro de auditoría de la actividad de datos maestros.",
+    "Manual de operaciones para soporte de recursos humanos.",
+    "Reporte de alineación de posición/centros de costos."
+   ],
+   "copilot": "OMEGA© ayuda a responder consultas de recursos humanos, resumir pendientes y preparar solicitudes para revisión responsable."
+  },
+  "industrias/executive-reporting": {
+   "title": "Reportes ejecutivos",
+   "intro": "Un solo número para cada pregunta de la dirección, y el camino hasta su origen.",
+   "problem": "Cada equipo tiene su versión del mismo indicador. La junta se va en discutir cuál es el bueno.",
+   "whatWeDo": [
+    "Capa semántica común entre áreas de negocio.",
+    "Tableros ejecutivos alineados a la capa semántica.",
+    "Trazabilidad desde cada KPI hasta los datos de origen.",
+    "Reglas de validación y conciliación de fuentes.",
+    "Gobernanza de datos con responsables claros por dominio.",
+    "Estrategia de actualización alineada con la cadencia operativa."
+   ],
+   "useCases": [
+    "Tablero para el consejo directivo, CFO, COO y CEO.",
+    "Monitoreo del estado actual de KPI estratégicos.",
+    "Pronóstico y gestión del desempeño.",
+    "Generación del paquete para el consejo con trazabilidad por cifra.",
+    "Preguntas y respuestas ejecutivas sobre datos gobernados a través de OMEGA©.",
+    "Visibilidad estratégica en todas las áreas de negocio."
+   ],
+   "capabilities": [
+    "Power BI",
+    "Tableau",
+    "Looker Studio",
+    "Capa semántica",
+    "Linaje",
+    "Gobernanza de datos",
+    "Catálogo de KPI",
+    "Pronóstico"
+   ],
+   "deliverables": [
+    "Capa semántica documentada que cubre los KPIs principales.",
+    "Tableros ejecutivos conectados a la capa semántica.",
+    "Reportes de conciliación entre fuentes.",
+    "Linaje de cada KPI desde el tablero hasta los eventos de origen.",
+    "Mapa de gobernanza y responsables.",
+    "Plantilla del paquete para el consejo por ciclo."
+   ],
+   "copilot": "OMEGA© ayuda a responder preguntas ejecutivas, explicar variaciones y presentar evidencia con las mismas definiciones de negocio acordadas."
+  },
+  "industrias/sap-integrations": {
+   "title": "Integraciones SAP",
+   "intro": "Interfaces que se caen, IDocs atorados y cambios que rompen lo que sigue. Vigilados y con reproceso.",
+   "problem": "Sin acuerdos por escrito, sin monitoreo y sin forma de reprocesar, cada cambio en SAP puede romper algo más adelante. Y nadie sabe dónde empezó.",
+   "whatWeDo": [
+    "Conectividad entre SAP y terceros con contratos versionados.",
+    "Monitoreo de interfaces, IDocs y trabajos críticos.",
+    "Soporte evolutivo con pruebas de regresión.",
+    "Reestructuración de integraciones frágiles sin interrumpir los flujos en producción.",
+    "Registro de auditoría por interfaz y lógica de reprocesamiento.",
+    "Modernización de sistemas anteriores mediante rutas de migración controladas."
+   ],
+   "useCases": [
+    "Estabilización de interfaces frágiles SAP a terceros.",
+    "Monitoreo centralizado de IDocs y flujos de middleware.",
+    "Conciliación entre SAP y sistemas externos.",
+    "Modernización de sistemas anteriores con migración controlada.",
+    "Datos de SAP expuestos por API, con control.",
+    "Continuidad operativa en entornos híbridos SAP."
+   ],
+   "capabilities": [
+    "RFC",
+    "IDocs",
+    "BAPIs",
+    "Boomi",
+    "HCI / CPI",
+    "PI / PO",
+    "IBM MQ",
+    "Message Broker",
+    "REST / SOAP"
+   ],
+   "deliverables": [
+    "Mapa de integración con responsables y SLA.",
+    "Tablero de monitoreo para las interfaces críticas acordadas.",
+    "Manual de reprocesamiento para fallas comunes.",
+    "Contratos versionados con consumidores.",
+    "Manual de operación y rotación de guardia.",
+    "Hoja de ruta para retirar sistemas anteriores."
+   ],
+   "copilot": "OMEGA© ayuda a consultar el estado de procesos entre SAP y otras plataformas, explicar diferencias y preparar seguimientos controlados."
+  },
+  "industrias/process-automation": {
+   "title": "Automatización de procesos",
+   "intro": "Cierres, conciliaciones y reportes que salen del correo y del Excel.",
+   "problem": "Los cierres, las conciliaciones y los reportes se hacen a mano y se revisan al final, cuando ya no hay tiempo de corregir.",
+   "whatWeDo": [
+    "Automatización asistida con validación humana previa.",
+    "Reglas de negocio explícitas para identificar inconsistencias manuales.",
+    "Procesos auditables y reprocesables.",
+    "Intervención humana antes de cualquier acción crítica.",
+    "Tableros operativos que muestran la actividad asistida.",
+    "Motor de notificaciones conectado a alertas operativas."
+   ],
+   "useCases": [
+    "Tareas manuales de cierre financiero trasladadas a un flujo asistido.",
+    "Cadenas de aprobación migradas del correo electrónico a controles estructurados.",
+    "Controles de validación para actualizaciones de datos maestros.",
+    "Motor de notificaciones conectado a alertas operativas.",
+    "Generación de reportes recurrentes con validación.",
+    "Clasificación de excepciones asistida por IA."
+   ],
+   "capabilities": [
+    "Motores de flujo de trabajo",
+    "Reglas de negocio",
+    "Flujos de aprobación",
+    "Registro de auditoría",
+    "RAG",
+    "Soporte para decisiones de ML",
+    "Conceptos de minería de procesos"
+   ],
+   "deliverables": [
+    "Mapa de automatización con puntos de control por proceso.",
+    "Registro de actividad para las acciones asistidas acordadas.",
+    "Tableros para el proceso asistido.",
+    "Ruta de reversión para cualquier paso automatizado.",
+    "Traspaso de gobierno y operaciones.",
+    "Tablero de adopción y uso."
+   ],
+   "copilot": "OMEGA© es el lugar natural para la automatización asistida: propone la acción, muestra la evidencia y espera la aprobación humana antes de que suceda algo."
+  },
+  "industrias/internal-support": {
+   "title": "Soporte interno",
+   "intro": "Una mesa de ayuda que recuerda lo que ya se resolvió y sabe a quién pasarle lo demás.",
+   "problem": "Los tickets se repiten, los manuales están regados y todo depende de las dos personas que saben dónde está cada cosa.",
+   "whatWeDo": [
+    "Mesa de ayuda asistida sobre documentación y procesos internos.",
+    "ITSM y gestión de cambios en SAP Solution Manager.",
+    "Búsqueda inteligente en toda la documentación corporativa.",
+    "Escalamiento estructurado L1 / L2 / L3.",
+    "Ciclo de mejora continua de la calidad de la documentación.",
+    "Clasificación y enrutamiento de tickets entre equipos."
+   ],
+   "useCases": [
+    "Clasificación y enrutamiento de tickets entre equipos.",
+    "Búsqueda de documentación en manuales y SOP.",
+    "Mesa de ayuda L1 basada en la base de conocimientos.",
+    "Gestión del cambio con trazabilidad.",
+    "Guías de escalamiento para incidentes críticos.",
+    "Ciclo de mejora continua sobre los datos de soporte."
+   ],
+   "capabilities": [
+    "ITSM",
+    "SAP Solution Manager",
+    "Gestión de cambios",
+    "Gestión de pruebas",
+    "Documentación",
+    "RAG",
+    "Base de conocimientos",
+    "Enrutamiento de tickets"
+   ],
+   "deliverables": [
+    "Modelo ITSM con categorías, responsables y SLA.",
+    "Corpus de documentación indexada para búsqueda asistida.",
+    "Guía de escalamiento y rotación de guardia.",
+    "Registro de actividad de tickets y rutas de resolución.",
+    "Manual de operación y cadencia de mejora continua.",
+    "Asistente de respuesta de primera línea conectado a la base de conocimientos."
+   ],
+   "copilot": "OMEGA© puede actuar como soporte de primera línea: respondiendo preguntas sobre documentación y procesos con citas y pasando lo demás a una persona con el contexto completo."
+  },
+  "industrias/data-governance": {
+   "title": "Gobernanza de datos",
+   "intro": "Un diccionario común, reglas de calidad y un responsable para cada dato.",
+   "problem": "Hay catálogos sin dueño, reglas que nadie aplica y cifras que cambian según la fuente. El auditor pregunta y no hay con qué contestar.",
+   "whatWeDo": [
+    "Diccionario común y reglas de calidad versionadas.",
+    "Validación de catálogos y conciliación entre fuentes.",
+    "Trazabilidad de extremo a extremo hasta el reporte final.",
+    "Capa semántica compartida entre áreas de negocio.",
+    "Política de gobernanza con responsables claros por dominio.",
+    "Capas Bronze / Silver / Gold con controles de calidad."
+   ],
+   "useCases": [
+    "Diccionario de datos maestros con propietarios por dominio.",
+    "Reglas de calidad de datos versionadas y notificadas con excepciones.",
+    "Base de datos en capas Bronze / Silver / Gold.",
+    "Linaje de un extremo a otro desde KPI hasta el evento de origen.",
+    "Evidencia trazable para revisiones de cumplimiento y gobernanza.",
+    "Contexto gobernado para respuestas y decisiones verificables con OMEGA©."
+   ],
+   "capabilities": [
+    "Diccionario común",
+    "Reglas de calidad",
+    "Linaje",
+    "Capa semántica",
+    "Gestión de datos maestros",
+    "Reportes",
+    "Marcos de seguridad",
+    "Cumplimiento"
+   ],
+   "deliverables": [
+    "Diccionario de datos con un responsable por término.",
+    "Biblioteca de reglas de calidad y reportes de excepciones.",
+    "Mapa de linaje desde la fuente hasta el reporte.",
+    "Política de gobernanza con roles y cadencia claros.",
+    "Manual de operaciones para administradores de datos.",
+    "Paquete de evidencia listo para auditoría por revisión de gobernanza."
+   ],
+   "copilot": "OMEGA© ayuda a responder con definiciones acordadas, mostrar la evidencia disponible y conservar el contexto necesario para revisión."
+  }
+ },
+ "dominios": [
+  {
+   "id": "personas-nomina",
+   "title": "Personas, talento y nómina",
+   "promise": "Una operación de personas conectada, precisa y preparada para cada país.",
+   "description": "Diseñamos y evolucionamos el núcleo de recursos humanos, talento, tiempo y nómina para que los datos del empleado, las reglas del negocio y la ejecución operativa trabajen como un solo sistema.",
+   "services": [
+    {
+     "title": "Estrategia y arquitectura de recursos humanos",
+     "description": "Evaluamos procesos, aplicaciones, datos y modelo operativo para definir una hoja de ruta realista hacia una plataforma de personas más simple, integrada y medible.",
+     "outcomes": [
+      "Hoja de ruta",
+      "Caso de negocio"
+     ]
+    },
+    {
+     "title": "SAP SuccessFactors Employee Central",
+     "description": "Implementamos y optimizamos el núcleo global de empleados, estructuras, posiciones y eventos de ciclo de vida con reglas, permisos y flujos alineados a la organización.",
+     "outcomes": [
+      "Core HR",
+      "Dato maestro"
+     ]
+    },
+    {
+     "title": "SAP Employee Central Payroll",
+     "description": "Diseñamos, implementamos y estabilizamos nómina en la nube conectando Employee Central, Finanzas, tiempo, prestaciones e interfaces bancarias.",
+     "outcomes": [
+      "Nómina cloud",
+      "Integración financiera"
+     ]
+    },
+    {
+     "title": "Modernización SAP HCM y Payroll",
+     "description": "Evolucionamos entornos on-premise, híbridos o privados preservando reglas críticas, históricos y continuidad operativa mientras se reduce complejidad técnica.",
+     "outcomes": [
+      "Continuidad",
+      "Menor complejidad"
+     ]
+    },
+    {
+     "title": "Localización y operación de nómina",
+     "description": "Configuramos reglas fiscales, legales y estatutarias por país, calendarios de pago, reportes regulatorios y controles de cierre con una base global gobernada.",
+     "outcomes": [
+      "Cumplimiento local",
+      "Modelo global"
+     ]
+    },
+    {
+     "title": "Nómina gestionada",
+     "description": "Operamos ciclos de nómina con calendario, controles, incidencias, conciliación y niveles de servicio definidos para que el equipo interno conserve visibilidad sin cargar toda la operación.",
+     "outcomes": [
+      "SLA operativo",
+      "Control de cierre"
+     ]
+    },
+    {
+     "title": "Reclutamiento e incorporación",
+     "description": "Conectamos vacantes, selección, oferta, documentación e incorporación para reducir capturas duplicadas y acelerar el tiempo hasta productividad.",
+     "outcomes": [
+      "Experiencia del candidato",
+      "Onboarding digital"
+     ]
+    },
+    {
+     "title": "Aprendizaje, desempeño y objetivos",
+     "description": "Implementamos capacidades para asignar aprendizaje, evaluar desempeño, alinear objetivos y convertir conversaciones de talento en decisiones trazables.",
+     "outcomes": [
+      "Desarrollo continuo",
+      "Objetivos alineados"
+     ]
+    },
+    {
+     "title": "Compensación y sucesión",
+     "description": "Orquestamos ciclos de mérito, bonos, calibración, talento clave y planes de sucesión con reglas transparentes y escenarios presupuestales.",
+     "outcomes": [
+      "Equidad y control",
+      "Planeación de talento"
+     ]
+    },
+    {
+     "title": "Tiempo, asistencia y fuerza laboral",
+     "description": "Integramos horarios, turnos, ausencias, marcajes, horas extra y reglas de convenio con nómina y operación para reducir excepciones manuales.",
+     "outcomes": [
+      "Tiempo confiable",
+      "Menos excepciones"
+     ]
+    },
+    {
+     "title": "Autoservicio, documentos y workflows",
+     "description": "Creamos experiencias para empleados y líderes con solicitudes guiadas, aprobaciones, notificaciones, generación documental y expediente digital.",
+     "outcomes": [
+      "Menos correos",
+      "Trazabilidad"
+     ]
+    },
+    {
+     "title": "Migración, calidad y pruebas de datos HR",
+     "description": "Perfilamos, transformamos, cargamos y conciliamos datos; además automatizamos comparaciones de nómina, regresión, actualizaciones legales y cierre anual.",
+     "outcomes": [
+      "Migración controlada",
+      "Pruebas repetibles"
+     ]
+    },
+    {
+     "title": "Analítica de personas y nómina",
+     "description": "Construimos reportes operativos y ejecutivos sobre plantilla, costo, ausentismo, rotación, excepciones y resultados de nómina con trazabilidad al dato fuente.",
+     "outcomes": [
+      "Visibilidad ejecutiva",
+      "Dato auditable"
+     ]
+    }
+   ],
+   "problems": [
+    {
+     "title": "Datos de empleado fragmentados",
+     "description": "La información cambia entre HR, nómina, tiempo, finanzas y proveedores, generando diferencias que terminan corrigiéndose durante el cierre."
+    },
+    {
+     "title": "Procesos que dependen de intervención manual",
+     "description": "Altas, movimientos, incidencias, aprobaciones y conciliaciones requieren correos, hojas de cálculo o capturas repetidas."
+    },
+    {
+     "title": "Nómina difícil de cambiar y comprobar",
+     "description": "Las reglas locales, integraciones y pruebas no tienen una trazabilidad común, aumentando riesgo ante actualizaciones y cierres."
+    }
+   ],
+   "approach": [
+    {
+     "step": "01",
+     "title": "Mapear la operación real",
+     "description": "Documentamos reglas, responsables, calendarios, interfaces, controles y excepciones antes de proponer cambios."
+    },
+    {
+     "step": "02",
+     "title": "Diseñar el núcleo y sus integraciones",
+     "description": "Definimos qué vive en SuccessFactors, HCM, nómina, tiempo y sistemas externos, con una fuente responsable para cada dato."
+    },
+    {
+     "step": "03",
+     "title": "Migrar, probar y estabilizar",
+     "description": "Ejecutamos conversiones, paralelos, regresión, capacitación y soporte de cierre hasta que la operación sea repetible."
+    }
+   ],
+   "deliverables": [
+    "Mapa de procesos, reglas y responsables",
+    "Arquitectura HR y nómina objetivo",
+    "Configuración e integraciones documentadas",
+    "Datos migrados y conciliados",
+    "Evidencia de pruebas y resultados paralelos",
+    "Modelo de soporte y calendario operativo"
+   ]
+  },
+  {
+   "id": "sap-erp",
+   "title": "SAP ERP, S/4HANA y transformación",
+   "promise": "Transformar el núcleo sin perder control del negocio.",
+   "description": "Acompañamos la evolución del ERP desde la estrategia y el caso de negocio hasta la migración, implementación, integración y estabilización de procesos críticos.",
+   "services": [
+    {
+     "title": "Estrategia y readiness de S/4HANA",
+     "href": "/services/sap#estrategia",
+     "description": "Analizamos procesos, simplification items, custom code, datos, integraciones e infraestructura para construir una ruta viable y priorizada.",
+     "outcomes": [
+      "Readiness",
+      "Roadmap ejecutivo"
+     ]
+    },
+    {
+     "title": "Caso de negocio y prueba de valor",
+     "href": "/services/sap#estrategia",
+     "description": "Traducimos la transformación en impacto operativo, inversión, riesgos, dependencias y valor esperado antes de comprometer el programa completo.",
+     "outcomes": [
+      "Decisión informada",
+      "Alcance defendible"
+     ]
+    },
+    {
+     "title": "SAP Cloud ERP, RISE y GROW",
+     "href": "/services/sap#s4hana",
+     "description": "Diseñamos la arquitectura, responsabilidades y modelo de operación para escenarios de nube pública o privada, extensiones y servicios gestionados.",
+     "outcomes": [
+      "Arquitectura cloud",
+      "Modelo operativo"
+     ]
+    },
+    {
+     "title": "Implementación greenfield",
+     "href": "/services/sap#s4hana",
+     "description": "Rediseñamos procesos con principios fit-to-standard, una base limpia de datos y una gobernanza que controla extensiones y excepciones.",
+     "outcomes": [
+      "Núcleo limpio",
+      "Proceso estandarizado"
+     ]
+    },
+    {
+     "title": "Conversión brownfield",
+     "href": "/services/sap#s4hana",
+     "description": "Convertimos el sistema existente preservando la continuidad y atendiendo código, datos, interfaces, pruebas y ventanas de cutover.",
+     "outcomes": [
+      "Continuidad ERP",
+      "Cutover controlado"
+     ]
+    },
+    {
+     "title": "Transición selectiva de datos",
+     "href": "/services/sap#datos",
+     "description": "Combinamos rediseño y conservación para migrar solamente sociedades, periodos y datos necesarios, reduciendo volumen y exposición del programa.",
+     "outcomes": [
+      "Menor volumen",
+      "Transformación selectiva"
+     ]
+    },
+    {
+     "title": "Finanzas y control",
+     "href": "/services/sap#finanzas",
+     "description": "Integramos contabilidad, cierres, activos, tesorería, costos, rentabilidad y consolidación con controles y reportes consistentes.",
+     "outcomes": [
+      "Cierre confiable",
+      "Visibilidad financiera"
+     ]
+    },
+    {
+     "title": "Compras y abastecimiento",
+     "href": "/services/sap#operaciones",
+     "description": "Diseñamos solicitud, aprobación, compra, recepción, factura y evaluación de proveedores con automatización y reglas de cumplimiento.",
+     "outcomes": [
+      "Ciclo procure-to-pay",
+      "Control del gasto"
+     ]
+    },
+    {
+     "title": "Cadena de suministro y logística",
+     "href": "/services/sap#operaciones",
+     "description": "Conectamos planeación, inventario, almacenes, producción, pedidos, transporte y distribución para mejorar continuidad y nivel de servicio.",
+     "outcomes": [
+      "Flujo de punta a punta",
+      "Menos interrupciones"
+     ]
+    },
+    {
+     "title": "SAP HANA, BW y analítica",
+     "href": "/services/sap#datos",
+     "description": "Dimensionamos, migramos y optimizamos plataformas HANA, BW y modelos analíticos para acelerar consulta, integración y toma de decisiones.",
+     "outcomes": [
+      "Rendimiento",
+      "Modelo analítico"
+     ]
+    },
+    {
+     "title": "Extensiones sobre SAP BTP",
+     "href": "/services/sap#tecnologia",
+     "description": "Construimos extensiones side-by-side, automatizaciones, aplicaciones y servicios que amplían SAP sin comprometer el núcleo estándar.",
+     "outcomes": [
+      "Clean core",
+      "Innovación desacoplada"
+     ]
+    },
+    {
+     "title": "Integración y estabilización post-arranque",
+     "href": "/services/sap#ams",
+     "description": "Orquestamos interfaces, cutover, hypercare, monitoreo y transferencia de conocimiento para que la nueva plataforma se convierta en operación estable.",
+     "outcomes": [
+      "Hypercare",
+      "Adopción operativa"
+     ]
+    }
+   ],
+   "problems": [
+    {
+     "title": "Un ERP que limita el cambio",
+     "description": "El código, las interfaces y las decisiones históricas convierten cada evolución en un proyecto de alto riesgo."
+    },
+    {
+     "title": "Ruta a S/4HANA sin decisión clara",
+     "description": "No está definido qué conservar, rediseñar, retirar o mover a nube, ni el costo operativo de cada alternativa."
+    },
+    {
+     "title": "Procesos distintos dentro de la misma empresa",
+     "description": "Finanzas, compras, inventario y logística trabajan con definiciones y controles que no siempre cierran entre sí."
+    }
+   ],
+   "approach": [
+    {
+     "step": "01",
+     "title": "Evaluar proceso, dato y tecnología",
+     "description": "Revisamos simplificaciones, custom code, volumen, calidad de datos, integraciones, infraestructura y capacidad de cambio."
+    },
+    {
+     "step": "02",
+     "title": "Elegir una ruta defendible",
+     "description": "Comparamos greenfield, conversión y transición selectiva con alcance, dependencias, riesgo, costo y beneficio verificables."
+    },
+    {
+     "step": "03",
+     "title": "Entregar por frentes gobernados",
+     "description": "Coordinamos diseño, construcción, datos, integración, pruebas, cutover y estabilización con criterios de salida por fase."
+    }
+   ],
+   "deliverables": [
+    "Readiness y mapa de dependencias",
+    "Caso de negocio y roadmap de transformación",
+    "Diseño de procesos y arquitectura objetivo",
+    "Plan de migración y reconciliación de datos",
+    "Plan de pruebas, cutover y reversa",
+    "Modelo de hypercare y transferencia"
+   ]
+  },
+  {
+   "id": "fabrica-integracion",
+   "title": "Software a la medida e integración",
+   "promise": "Más capacidad de entrega, con agentes de IA y calidad comprobada.",
+   "description": "Un equipo multidisciplinario, apoyado por agentes de IA, que convierte pendientes en productos, mejoras e integraciones fáciles de mantener.",
+   "services": [
+    {
+     "title": "ABAP + Fiori Factory",
+     "description": "Atendemos la demanda SAP con equipos especializados, patrones reutilizables, estimación consistente, pruebas integradas y liberaciones frecuentes.",
+     "outcomes": [
+      "Ciclos más cortos"
+     ]
+    },
+    {
+     "title": "Desarrollo ABAP",
+     "description": "Construimos y evolucionamos reportes, interfaces, conversiones, mejoras, formularios y workflows para ECC y S/4HANA con estándares y revisión técnica.",
+     "outcomes": [
+      "Código gobernado",
+      "Rendimiento"
+     ]
+    },
+    {
+     "title": "Experiencias Fiori y SAPUI5",
+     "description": "Diseñamos aplicaciones responsivas orientadas a tareas, con OData, roles, Launchpad y una experiencia coherente para usuarios de negocio.",
+     "outcomes": [
+      "UX empresarial",
+      "Movilidad"
+     ]
+    },
+    {
+     "title": "Software a la medida",
+     "description": "Creamos plataformas empresariales, productos internos y herramientas funcionales alrededor de procesos que una solución estándar no resuelve adecuadamente.",
+     "outcomes": [
+      "Producto propio",
+      "Arquitectura mantenible"
+     ]
+    },
+    {
+     "title": "Portales y aplicaciones internas",
+     "description": "Construimos frontales para empleados, clientes, proveedores y operación con identidad, permisos, búsqueda, notificaciones y seguimiento.",
+     "outcomes": [
+      "Autoservicio",
+      "Experiencia unificada"
+     ]
+    },
+    {
+     "title": "APIs y microservicios",
+     "description": "Diseñamos servicios reutilizables con contratos claros, versionado, seguridad, documentación y observabilidad de punta a punta.",
+     "outcomes": [
+      "API-first",
+      "Reutilización"
+     ]
+    },
+    {
+     "title": "Integración SAP y middleware",
+     "description": "Conectamos SAP y terceros mediante RFC, BAPI, IDoc, OData, REST, SOAP, eventos, CPI, PI/PO y plataformas de integración empresarial.",
+     "outcomes": [
+      "Menos silos",
+      "Interfaces observables"
+     ]
+    },
+    {
+     "title": "NetWeaver, Web Dynpro y portales",
+     "description": "Mantenemos y modernizamos capacidades existentes de NetWeaver, Web Dynpro, Portal, ESS y MSS con una ruta clara de evolución.",
+     "outcomes": [
+      "Continuidad tecnológica",
+      "Plan de evolución"
+     ]
+    },
+    {
+     "title": "Forms, workflow y automatización",
+     "description": "Digitalizamos formularios, aprobaciones, reglas, tareas y excepciones con SAP Workflow, Adobe Forms y servicios modernos de automatización.",
+     "outcomes": [
+      "Menos captura",
+      "Proceso trazable"
+     ]
+    },
+    {
+     "title": "QA, pruebas y DevSecOps",
+     "description": "Integramos análisis estático, revisión, pruebas funcionales, regresión, seguridad, transportes y evidencia dentro del flujo de entrega.",
+     "outcomes": [
+      "Calidad integrada",
+      "Liberación confiable"
+     ]
+    },
+    {
+     "title": "Modernización de aplicaciones",
+     "description": "Renovamos experiencia, arquitectura, integraciones y operación de aplicaciones anteriores sin exigir un reemplazo total en un solo paso.",
+     "outcomes": [
+      "Riesgo progresivo",
+      "Vida útil extendida"
+     ]
+    },
+    {
+     "title": "Soporte y evolución continua",
+     "description": "Tomamos responsabilidad por incidencias L2/L3, deuda técnica, mejoras, observabilidad y roadmap para dar continuidad a las plataformas entregadas.",
+     "outcomes": [
+      "SLA",
+      "Backlog evolutivo"
+     ]
+    }
+   ],
+   "problems": [
+    {
+     "title": "Backlog creciente y entregas impredecibles",
+     "description": "La demanda ABAP, Fiori, integraciones y aplicaciones compite por los mismos especialistas y pierde prioridad entre urgencias."
+    },
+    {
+     "title": "Costo alto por trabajo repetido",
+     "description": "Estimaciones, componentes, pruebas y documentación se recrean proyecto por proyecto en lugar de aprovechar patrones."
+    },
+    {
+     "title": "Velocidad que genera deuda",
+     "description": "Cuando QA, seguridad, rendimiento y observabilidad llegan al final, la entrega rápida se convierte en retrabajo productivo."
+    }
+   ],
+   "approach": [
+    {
+     "step": "01",
+     "title": "Clasificar y dimensionar la demanda",
+     "description": "Separamos mantenimiento, evolutivos, productos e integraciones; acordamos criterios, prioridad y capacidad por célula."
+    },
+    {
+     "step": "02",
+     "title": "Acelerar el flujo",
+     "description": "Aplicamos estándares, activos reutilizables, automatización, revisiones y pruebas dentro de una cadencia visible."
+    },
+    {
+     "step": "03",
+     "title": "Medir costo, tiempo y calidad",
+     "description": "Seguimos throughput, cycle time, defectos, retrabajo, predictibilidad y ahorro frente a la base acordada."
+    }
+   ],
+   "deliverables": [
+    "Backlog priorizado y modelo de capacidad",
+    "Arquitectura y estándares de desarrollo",
+    "Componentes y patrones reutilizables",
+    "Código, pruebas y documentación por liberación",
+    "Tablero de costo, tiempo y calidad",
+    "Roadmap de soporte y evolución"
+   ]
+  },
+  {
+   "id": "operacion-ams",
+   "title": "Operación, AMS y fuerza laboral",
+   "promise": "Plataformas críticas estables, observables y en evolución continua.",
+   "description": "Operamos aplicaciones y plataformas con acuerdos claros, cobertura especializada y mejora continua; además conectamos tiempo y fuerza laboral con HR, nómina y operación.",
+   "services": [
+    {
+     "title": "Application Management Services 24/7",
+     "description": "Atendemos aplicaciones SAP y no SAP con monitoreo, priorización, resolución, análisis de causa y gobierno de niveles de servicio.",
+     "outcomes": [
+      "Cobertura global",
+      "SLA medible"
+     ]
+    },
+    {
+     "title": "Soporte funcional SAP",
+     "description": "Damos continuidad a Finanzas, Logística, Compras, Ventas, HR, Nómina, Tiempo y Talento con especialistas funcionales y técnicos coordinados.",
+     "outcomes": [
+      "Soporte integral",
+      "Menor escalamiento"
+     ]
+    },
+    {
+     "title": "SAP Basis y operación técnica",
+     "description": "Administramos disponibilidad, jobs, transportes, copias, usuarios técnicos, rendimiento, capacidad y coordinación de infraestructura.",
+     "outcomes": [
+      "Estabilidad",
+      "Observabilidad"
+     ]
+    },
+    {
+     "title": "Mantenimiento correctivo y evolutivo",
+     "description": "Separamos urgencias, problemas recurrentes y mejoras para estabilizar hoy mientras se reduce la causa estructural del backlog.",
+     "outcomes": [
+      "Menos reincidencia",
+      "Mejora continua"
+     ]
+    },
+    {
+     "title": "Actualizaciones, soporte legal y regresión",
+     "description": "Planeamos y ejecutamos support packs, notas, cambios legales, pruebas de regresión y ventanas productivas con evidencia y reversibilidad.",
+     "outcomes": [
+      "Cambio seguro",
+      "Cumplimiento"
+     ]
+    },
+    {
+     "title": "Mesa de servicio y experiencia del usuario",
+     "description": "Diseñamos intake, clasificación, comunicación, base de conocimiento, autoservicio y seguimiento para que el soporte también sea una buena experiencia.",
+     "outcomes": [
+      "Atención clara",
+      "Conocimiento reusable"
+     ]
+    },
+    {
+     "title": "WorkForce Software",
+     "description": "Implementamos, integramos y optimizamos capacidades de gestión de tiempo, turnos y fuerza laboral conectadas a SAP y a sistemas de nómina.",
+     "outcomes": [
+      "Fuerza laboral conectada",
+      "Tiempo preciso"
+     ]
+    },
+    {
+     "title": "Servicios UKG",
+     "description": "Realizamos diagnóstico, implementación, optimización, integraciones, adopción y soporte especializado para plataformas UKG.",
+     "outcomes": [
+      "Mejor utilización",
+      "Adopción"
+     ]
+    },
+    {
+     "title": "Integraciones ADP y ecosistema HR",
+     "description": "Conectamos proveedores de nómina, tiempo, beneficios, identidad y talento con contratos de datos, conciliación y monitoreo de interfaces.",
+     "outcomes": [
+      "Ecosistema conectado",
+      "Conciliación"
+     ]
+    },
+    {
+     "title": "Staff augmentation especializado",
+     "description": "Integramos perfiles técnicos, funcionales y de producto a equipos existentes con objetivos, responsabilidades y transferencia de conocimiento definidos.",
+     "outcomes": [
+      "Capacidad inmediata",
+      "Conocimiento transferido"
+     ]
+    },
+    {
+     "title": "Gestión del cambio y adopción",
+     "description": "Preparamos impactos por rol, comunicación, formación, champions y medición de adopción para convertir el lanzamiento en uso sostenido.",
+     "outcomes": [
+      "Uso sostenido",
+      "Menor fricción"
+     ]
+    }
+   ],
+   "problems": [
+    {
+     "title": "Incidentes que se repiten",
+     "description": "El soporte cierra tickets, pero las causas estructurales permanecen y vuelven a consumir capacidad del negocio."
+    },
+    {
+     "title": "Responsabilidad fragmentada",
+     "description": "Funcional, Basis, infraestructura, proveedor y usuario operan con métricas distintas y sin una visión de servicio completa."
+    },
+    {
+     "title": "Tiempo y fuerza laboral desconectados",
+     "description": "Turnos, marcajes, ausencias y horas extra no llegan con precisión a nómina ni a la planeación operativa."
+    }
+   ],
+   "approach": [
+    {
+     "step": "01",
+     "title": "Establecer el modelo de servicio",
+     "description": "Definimos alcance, severidades, SLA, RACI, horarios, escalamiento, herramientas y criterios de comunicación."
+    },
+    {
+     "step": "02",
+     "title": "Tomar control con conocimiento",
+     "description": "Levantamos aplicaciones, jobs, interfaces, calendarios, riesgos y pendientes; documentamos lo mínimo necesario para operar."
+    },
+    {
+     "step": "03",
+     "title": "Estabilizar y mejorar",
+     "description": "Separamos operación, problemas y evolución; medimos reincidencia, tiempo de solución, cumplimiento y valor del backlog."
+    }
+   ],
+   "deliverables": [
+    "Catálogo de servicios y matriz RACI",
+    "SLA, severidades y esquema de escalamiento",
+    "Runbooks y base de conocimiento",
+    "Monitoreo de aplicaciones e interfaces",
+    "Reporte operativo y de causas recurrentes",
+    "Roadmap trimestral de mejora"
+   ]
+  },
+  {
+   "id": "nube-datos",
+   "title": "Nube, datos y entornos SAP",
+   "promise": "Infraestructura eficiente y datos confiables desde origen hasta decisión.",
+   "description": "Diseñamos, migramos y operamos plataformas cloud y de datos; reducimos el peso de los landscapes SAP y automatizamos entornos de prueba, refreshes y retiro de sistemas.",
+   "services": [
+    {
+     "title": "Estrategia y assessment cloud",
+     "description": "Evaluamos aplicaciones, infraestructura, dependencias, costos, seguridad y criticidad para definir oleadas y una arquitectura objetivo defendible.",
+     "outcomes": [
+      "Mapa de migración",
+      "TCO"
+     ]
+    },
+    {
+     "title": "SAP on AWS",
+     "href": "/services/cloud-data/aws",
+     "description": "Arquitectura, migración, operación y optimización de cargas SAP sobre AWS con foco en disponibilidad, rendimiento, seguridad y costo.",
+     "outcomes": [
+      "Arquitectura SAP",
+      "Operación cloud"
+     ]
+    },
+    {
+     "title": "AWS, Azure, GCP, privada e híbrida",
+     "description": "Construimos plataformas en la nube adecuada para cada carga, integrando identidad, red, observabilidad, datos y servicios compartidos.",
+     "outcomes": [
+      "Arquitectura multicloud",
+      "Conectividad"
+     ]
+    },
+    {
+     "title": "Migración y modernización cloud",
+     "description": "Ejecutamos rehost, replatform, refactor o retiro por oleadas con pruebas, cutover, reversa y estabilización operacional.",
+     "outcomes": [
+      "Oleadas controladas",
+      "Modernización"
+     ]
+    },
+    {
+     "title": "Cloud managed services",
+     "description": "Operamos infraestructura, plataforma, seguridad, respaldos, capacidad, observabilidad y respuesta a incidentes con cobertura continua.",
+     "outcomes": [
+      "24/7",
+      "Operación gobernada"
+     ]
+    },
+    {
+     "title": "FinOps y optimización de costo",
+     "description": "Hacemos visible el consumo, asignamos responsables, eliminamos desperdicio y definimos compromisos de capacidad sin comprometer el servicio.",
+     "outcomes": [
+      "Ahorro continuo",
+      "Costo por servicio"
+     ]
+    },
+    {
+     "title": "Resiliencia y recuperación",
+     "description": "Diseñamos alta disponibilidad, respaldos, geo-redundancia, recuperación ante desastre y ejercicios periódicos con RTO y RPO explícitos.",
+     "outcomes": [
+      "Continuidad",
+      "Recuperación probada"
+     ]
+    },
+    {
+     "title": "Plataformas de datos y pipelines",
+     "description": "Integramos ingesta, transformación, calidad, catálogo, linaje y publicación para entregar datos reproducibles a operación, analítica e IA.",
+     "outcomes": [
+      "Dato confiable",
+      "Linaje"
+     ]
+    },
+    {
+     "title": "BI, reporting y capa semántica",
+     "description": "Construimos indicadores, modelos y reportes con definiciones comunes, acceso gobernado y trazabilidad hasta el sistema fuente.",
+     "outcomes": [
+      "Una definición",
+      "Reporte auditable"
+     ]
+    },
+    {
+     "title": "Gestión de datos de prueba SAP",
+     "description": "Aprovisionamos subconjuntos consistentes y protegidos para pruebas, desarrollo, capacitación y resolución de incidencias sin replicar todo productivo.",
+     "outcomes": [
+      "Pruebas ágiles",
+      "Menor huella"
+     ]
+    },
+    {
+     "title": "Refresh, copias y entornos ligeros",
+     "description": "Automatizamos creación de clientes, copias selectivas, refreshes, enmascaramiento y orquestación para reducir tiempos y errores de preparación.",
+     "outcomes": [
+      "Entorno bajo demanda",
+      "Automatización"
+     ]
+    },
+    {
+     "title": "Retiro, archivo y acceso histórico",
+     "description": "Retiramos sistemas anteriores conservando la información necesaria para consulta, auditoría y retención sin mantener toda la plataforma activa.",
+     "outcomes": [
+      "Menor costo",
+      "Acceso histórico"
+     ]
+    }
+   ],
+   "problems": [
+    {
+     "title": "Costo cloud sin dueño",
+     "description": "El consumo crece por capacidad sobredimensionada, recursos inactivos y servicios compartidos sin asignación clara."
+    },
+    {
+     "title": "Reportes que no coinciden",
+     "description": "Cada área transforma los datos de forma distinta y no existe una definición común ni trazabilidad hasta el origen."
+    },
+    {
+     "title": "Entornos SAP lentos y pesados",
+     "description": "Copias completas, refreshes manuales y sistemas anteriores elevan almacenamiento, tiempo de preparación y exposición de datos."
+    }
+   ],
+   "approach": [
+    {
+     "step": "01",
+     "title": "Descubrir cargas, datos y dependencias",
+     "description": "Levantamos aplicaciones, flujos, niveles de servicio, sensibilidad, costo y relaciones técnicas antes de mover o rediseñar."
+    },
+    {
+     "step": "02",
+     "title": "Diseñar una plataforma gobernada",
+     "description": "Definimos landing zone, identidad, red, seguridad, observabilidad, datos, respaldo y responsabilidades de operación."
+    },
+    {
+     "step": "03",
+     "title": "Migrar y optimizar por oleadas",
+     "description": "Movemos con pruebas y reversa; después medimos disponibilidad, rendimiento, costo, calidad y uso de la plataforma."
+    }
+   ],
+   "deliverables": [
+    "Assessment de aplicaciones y TCO",
+    "Arquitectura cloud y de datos objetivo",
+    "Landing zone, seguridad y observabilidad",
+    "Pipelines, calidad, catálogo y linaje",
+    "Plan de migración, DR y pruebas",
+    "Modelo FinOps y operación gestionada"
+   ]
+  },
+  {
+   "id": "privacidad-transformacion",
+   "title": "Privacidad, seguridad y transformación de landscapes",
+   "promise": "Mover, proteger y separar información crítica con evidencia.",
+   "description": "Combinamos privacidad, seguridad de acceso y transformación selectiva de datos para responder a regulación, reorganizaciones, adquisiciones, desinversiones y evolución tecnológica.",
+   "services": [
+    {
+     "title": "Assessment de privacidad SAP",
+     "description": "Identificamos sistemas, datos sensibles, finalidades, accesos, transferencias, retención y exposición para priorizar un programa ejecutable.",
+     "outcomes": [
+      "Mapa de riesgo",
+      "Plan de remediación"
+     ]
+    },
+    {
+     "title": "Descubrimiento y clasificación de PII",
+     "description": "Localizamos información personal en tablas, campos, documentos e interfaces y la relacionamos con responsables y políticas.",
+     "outcomes": [
+      "Inventario PII",
+      "Trazabilidad"
+     ]
+    },
+    {
+     "title": "Enmascaramiento y anonimización",
+     "description": "Protegemos datos no productivos conservando consistencia referencial y utilidad de prueba para reducir exposición sin detener desarrollo.",
+     "outcomes": [
+      "No productivo seguro",
+      "Datos útiles"
+     ]
+    },
+    {
+     "title": "Acceso, rectificación y eliminación",
+     "description": "Diseñamos procesos para localizar, revelar, corregir o eliminar información de una persona con autorizaciones y evidencia completa.",
+     "outcomes": [
+      "Derechos del titular",
+      "Evidencia"
+     ]
+    },
+    {
+     "title": "Retención y minimización",
+     "description": "Traducimos políticas legales en reglas técnicas de conservación, bloqueo, archivo y eliminación para reducir datos innecesarios.",
+     "outcomes": [
+      "Política ejecutable",
+      "Menor exposición"
+     ]
+    },
+    {
+     "title": "Riesgo de acceso y segregación de funciones",
+     "description": "Analizamos roles, transacciones, conflictos y accesos críticos para priorizar remediación, mitigaciones y control continuo.",
+     "outcomes": [
+      "SoD",
+      "Acceso gobernado"
+     ]
+    },
+    {
+     "title": "Seguridad y hardening SAP",
+     "description": "Reducimos superficie de ataque mediante revisión de configuración, interfaces, cuentas, cifrado, logging, parches y monitoreo.",
+     "outcomes": [
+      "Hardening",
+      "Monitoreo"
+     ]
+    },
+    {
+     "title": "Carve-outs y separaciones",
+     "description": "Separamos sociedades, unidades, procesos y datos por desinversión o reorganización, controlando dependencias, privacidad y acuerdos transitorios.",
+     "outcomes": [
+      "Separación precisa",
+      "TSA reducido"
+     ]
+    },
+    {
+     "title": "Fusiones y consolidación de sistemas",
+     "description": "Integramos paisajes, maestros, estructuras y procesos después de una adquisición con reglas de calidad y reconciliación.",
+     "outcomes": [
+      "Integración M&A",
+      "Dato reconciliado"
+     ]
+    },
+    {
+     "title": "System Landscape Optimization",
+     "description": "Realineamos sociedades, plantas, controlling areas, maestros y datos históricos para reflejar una nueva estructura de negocio.",
+     "outcomes": [
+      "Landscape alineado",
+      "Estructura futura"
+     ]
+    },
+    {
+     "title": "Transformación y depuración selectiva",
+     "description": "Movemos, reasignamos, consolidamos o eliminamos datos de manera controlada para preparar migraciones, reducir volumen o corregir estructuras.",
+     "outcomes": [
+      "Dato transformado",
+      "Volumen optimizado"
+     ]
+    },
+    {
+     "title": "Nube soberana y cumplimiento",
+     "description": "Diseñamos opciones de alojamiento, residencia, acceso y operación alineadas con requisitos regulatorios y de soberanía de datos.",
+     "outcomes": [
+      "Residencia",
+      "Control jurisdiccional"
+     ]
+    }
+   ],
+   "problems": [
+    {
+     "title": "Datos sensibles sin mapa completo",
+     "description": "La organización conoce los sistemas principales, pero no todas las copias, interfaces, tablas y documentos que contienen PII."
+    },
+    {
+     "title": "Accesos y retención difíciles de demostrar",
+     "description": "Roles, mitigaciones, conservación y eliminación no siempre están conectados a responsables y evidencia auditable."
+    },
+    {
+     "title": "Transformaciones con datos mezclados",
+     "description": "Carve-outs, fusiones y reorganizaciones requieren separar o consolidar información sin romper procesos ni revelar datos indebidos."
+    }
+   ],
+   "approach": [
+    {
+     "step": "01",
+     "title": "Descubrir y clasificar",
+     "description": "Identificamos datos, finalidades, accesos, dependencias, jurisdicciones y obligaciones que condicionan la solución."
+    },
+    {
+     "step": "02",
+     "title": "Diseñar reglas ejecutables",
+     "description": "Convertimos políticas en controles de acceso, enmascaramiento, retención, transformación, aprobación y evidencia."
+    },
+    {
+     "step": "03",
+     "title": "Ejecutar y reconciliar",
+     "description": "Aplicamos cambios de forma selectiva, validamos integridad y dejamos trazas para negocio, seguridad, auditoría y legal."
+    }
+   ],
+   "deliverables": [
+    "Inventario de PII, accesos y dependencias",
+    "Matriz de riesgo y plan de remediación",
+    "Reglas de enmascaramiento y retención",
+    "Diseño de carve-out o consolidación",
+    "Datos transformados y reconciliados",
+    "Evidencia técnica y funcional de ejecución"
+   ]
+  },
+  {
+   "id": "innovacion-inteligencia",
+   "title": "IA aplicada e innovación empresarial",
+   "promise": "De información fragmentada a decisiones explicables y acciones supervisadas.",
+   "description": "Combinamos IA generativa, agentes especializados, modelos cuantitativos, automatización y software a la medida sobre datos gobernados. La autoridad permanece en las personas y cada resultado conserva contexto y evidencia.",
+   "services": [
+    {
+     "title": "OMEGA©",
+     "description": "Vuelve tus datos conocimiento por temas: indicadores de lo que ya pasó, predicciones de lo que puede pasar, una mesa de decisión con la causa raíz, su evidencia y las alternativas, y cada decisión vigilada hasta ver si funcionó.",
+     "outcomes": [
+      "Decisión explicable",
+      "Acción supervisada"
+     ]
+    },
+    {
+     "title": "IA generativa sobre datos privados",
+     "description": "Construimos experiencias con modelos de lenguaje, búsqueda aumentada, citas, permisos y controles que responden sobre conocimiento empresarial autorizado.",
+     "outcomes": [
+      "RAG corporativo",
+      "Respuesta con evidencia"
+     ]
+    },
+    {
+     "title": "Agentes especializados",
+     "description": "Diseñamos agentes con responsabilidades limitadas para investigar, validar, conciliar, preparar y escalar tareas sin darles autoridad irrestricta.",
+     "outcomes": [
+      "Rol limitado",
+      "Orquestación"
+     ]
+    },
+    {
+     "title": "Modelos cuantitativos y escenarios",
+     "description": "Construimos modelos calibrados para explorar sensibilidad, restricciones y rutas posibles antes de comprometer presupuesto, inventario, capacidad o servicio.",
+     "outcomes": [
+      "Comparación de rutas",
+      "Sensibilidad"
+     ]
+    },
+    {
+     "title": "Machine learning productivo",
+     "description": "Desarrollamos modelos de predicción, clasificación, recomendación y anomalías con MLOps, monitoreo, evaluación y responsables claros.",
+     "outcomes": [
+      "Modelo en producción",
+      "Monitoreo"
+     ]
+    },
+    {
+     "title": "Automatización inteligente",
+     "description": "Combinamos reglas, workflows, integraciones e IA para reducir tareas repetitivas manteniendo validación humana en decisiones sensibles.",
+     "outcomes": [
+      "Human-in-the-loop",
+      "Menor esfuerzo manual"
+     ]
+    },
+    {
+     "title": "Asistentes internos y conocimiento",
+     "description": "Creamos asistentes para soporte, políticas, procedimientos, onboarding y operación con acceso condicionado por identidad y rol.",
+     "outcomes": [
+      "Conocimiento accesible",
+      "Permisos anteriores"
+     ]
+    },
+    {
+     "title": "Inteligencia documental",
+     "description": "Extraemos, clasificamos, validamos y relacionamos información de contratos, facturas, expedientes y reportes para activar procesos posteriores.",
+     "outcomes": [
+      "Documento a dato",
+      "Validación"
+     ]
+    },
+    {
+     "title": "Detección de anomalías y calidad",
+     "description": "Combinamos reglas y aprendizaje para identificar cambios inesperados, datos incompletos y patrones que requieren investigación.",
+     "outcomes": [
+      "Alerta temprana",
+      "Priorización"
+     ]
+    },
+    {
+     "title": "Optimización de procesos y supply chain",
+     "description": "Estudiamos demanda, capacidad, inventario, restricciones y nivel de servicio para preparar alternativas operativas medibles.",
+     "outcomes": [
+      "Mejor alternativa",
+      "Restricciones visibles"
+     ]
+    },
+    {
+     "title": "Innovación BTP y soluciones a la medida",
+     "description": "Prototipamos y construimos nuevas experiencias, integraciones y productos digitales conectados al núcleo SAP y al ecosistema empresarial.",
+     "outcomes": [
+      "Prueba de valor",
+      "Producto escalable"
+     ]
+    },
+    {
+     "title": "Gobierno, evaluación y seguridad de IA",
+     "description": "Definimos casos autorizados, datos permitidos, evaluaciones, trazas, protección, límites de acción y revisión continua del comportamiento.",
+     "outcomes": [
+      "IA gobernada",
+      "Evaluación continua"
+     ]
+    }
+   ],
+   "problems": [
+    {
+     "title": "Información abundante, decisión lenta",
+     "description": "Los equipos invierten más tiempo buscando, conciliando y explicando señales que evaluando las alternativas disponibles."
+    },
+    {
+     "title": "IA aislada del proceso",
+     "description": "Un chat puede redactar, pero no conoce todas las reglas, permisos, restricciones ni efectos operativos de una acción."
+    },
+    {
+     "title": "Resultados difíciles de comprobar",
+     "description": "Sin evaluación, evidencia, responsables y límites de acción, una recomendación no puede incorporarse a una operación crítica."
+    }
+   ],
+   "approach": [
+    {
+     "step": "01",
+     "title": "Definir una decisión concreta",
+     "description": "Acordamos señal, responsable, frecuencia, datos permitidos, restricciones, alternativas y criterio de éxito."
+    },
+    {
+     "step": "02",
+     "title": "Construir inteligencia por capas",
+     "description": "El núcleo cuantitativo mide y compara; los agentes investigan; la IA generativa explica y prepara la interacción."
+    },
+    {
+     "step": "03",
+     "title": "Evaluar antes de ampliar",
+     "description": "Probamos exactitud, utilidad, seguridad, trazabilidad y adopción en un alcance limitado antes de conectar nuevas decisiones."
+    }
+   ],
+   "deliverables": [
+    "Contrato de decisión y matriz de responsabilidad",
+    "Mapa de datos, reglas y permisos",
+    "Modelo cuantitativo calibrado",
+    "Agentes y flujos con límites explícitos",
+    "Evaluaciones, trazas y evidencia de respuestas",
+    "Piloto medible y roadmap de escalamiento"
+   ]
+  }
+ ],
+ "areas": [
+  {
+   "id": "hr",
+   "title": "Recursos Humanos",
+   "problem": "Datos de plantilla dispersos entre SAP HCM, SuccessFactors, Excel y reportes manuales, con consultas retrasadas y validación manual.",
+   "whatWeDo": [
+    "Reportes de plantilla por unidad, centro y puesto.",
+    "Consultas asistidas en SAP HCM y SuccessFactors.",
+    "Seguimiento de ausencias, vacaciones y organigramas.",
+    "Validación de datos maestros y flujos de aprobación."
+   ],
+   "systems": [
+    "SAP HCM",
+    "SuccessFactors",
+    "Datos maestros",
+    "Flujos de trabajo",
+    "Reportes"
+   ],
+   "cta": "Hablemos de este caso"
+  },
+  {
+   "id": "finance",
+   "title": "Finanzas",
+   "problem": "Cierres y conciliaciones que dependen de Excel, partidas que aparecen tarde y reportes ejecutivos que cada equipo prepara de forma distinta.",
+   "whatWeDo": [
+    "Cierres mensuales con validaciones automatizadas.",
+    "Conciliaciones entre SAP FI, bancos y terceros.",
+    "Explicación de variaciones con trazabilidad hasta la fuente.",
+    "Validación de partidas y reportes antes de su publicación."
+   ],
+   "systems": [
+    "SAP FI",
+    "SAP CO",
+    "Reportes",
+    "Conciliaciones",
+    "Integraciones bancarias"
+   ],
+   "cta": "Hablemos de este caso"
+  },
+  {
+   "id": "operations",
+   "title": "Operaciones",
+   "problem": "Estados operativos distribuidos entre sistemas, alertas que llegan demasiado tarde y soporte funcional resuelto mediante cadenas de correo.",
+   "whatWeDo": [
+    "Monitoreo del estado actual de procesos.",
+    "Alertas basadas en reglas de negocio antes de que el problema se agrave.",
+    "Integración con sistemas operativos y de soporte.",
+    "Automatización de tareas repetitivas con validación humana."
+   ],
+   "systems": [
+    "Sistemas operativos",
+    "ERP",
+    "APIs internas",
+    "Alertas",
+    "Automatización"
+   ],
+   "cta": "Hablemos de este caso"
+  },
+  {
+   "id": "reporting",
+   "title": "Reportes ejecutivos",
+   "problem": "Tableros con cifras distintas entre áreas y reportes sin evidencia de origen para revisión de auditoría.",
+   "whatWeDo": [
+    "Tableros y reportes ejecutivos con trazabilidad a la fuente.",
+    "Trazabilidad desde el reporte final hasta los datos de origen.",
+    "Capa semántica común para las distintas áreas de negocio.",
+    "Validación de fuentes y reglas de calidad de datos."
+   ],
+   "systems": [
+    "Power BI",
+    "Tableau",
+    "Looker Studio",
+    "Capa semántica",
+    "Trazabilidad"
+   ],
+   "cta": "Hablemos de este caso"
+  },
+  {
+   "id": "support",
+   "title": "Soporte interno",
+   "problem": "Incidencias repetitivas, documentación dispersa y dependencia de pocas personas para resolver el soporte funcional o técnico.",
+   "whatWeDo": [
+    "Mesa de ayuda asistida sobre documentación y procesos internos.",
+    "ITSM y Change Management en Solution Manager.",
+    "Búsqueda inteligente en la documentación corporativa.",
+    "Escalamiento estructurado L1 / L2 / L3."
+   ],
+   "systems": [
+    "ITSM",
+    "SAP Solution Manager",
+    "Change Management",
+    "Test Management",
+    "Documentación"
+   ],
+   "cta": "Hablemos de este caso"
+  },
+  {
+   "id": "sap",
+   "title": "Integraciones SAP",
+   "problem": "Interfaces frágiles, IDocs con fallos sin monitoreo y cambios en SAP que rompen integraciones posteriores.",
+   "whatWeDo": [
+    "Conectividad entre SAP y terceros mediante contratos versionados.",
+    "Monitoreo de interfaces, IDocs y jobs críticos.",
+    "Soporte evolutivo con pruebas de regresión.",
+    "Rediseño de arquitectura sin afectar los procesos productivos."
+   ],
+   "systems": [
+    "RFC",
+    "IDocs",
+    "BAPIs",
+    "Boomi",
+    "HCI / CPI",
+    "PI / PO",
+    "IBM MQ"
+   ],
+   "cta": "Revisar la integración SAP"
+  },
+  {
+   "id": "automation",
+   "title": "Automatización de procesos",
+   "problem": "Cierres, conciliaciones y reportes recurrentes realizados a mano: alta carga manual y errores detectados demasiado tarde.",
+   "whatWeDo": [
+    "Automatización asistida con validación humana previa.",
+    "Reglas explícitas para identificar inconsistencias manuales.",
+    "Procesos auditables y reprocesables.",
+    "Supervisión humana antes de cualquier acción crítica."
+   ],
+   "systems": [
+    "Flujos de trabajo",
+    "Reglas de negocio",
+    "Reportes",
+    "Validaciones",
+    "Auditoría"
+   ],
+   "cta": "Hablemos de este caso"
+  },
+  {
+   "id": "governance",
+   "title": "Gobierno de datos",
+   "problem": "Catálogos sin responsables, reglas de calidad que no se aplican y cifras distintas entre fuentes que terminan en los reportes ejecutivos.",
+   "whatWeDo": [
+    "Diccionario común y reglas de calidad versionadas.",
+    "Validación de catálogos y conciliación entre fuentes.",
+    "Trazabilidad de principio a fin hasta el reporte final.",
+    "Capa semántica compartida entre áreas de negocio."
+   ],
+   "systems": [
+    "Diccionario común",
+    "Reglas de calidad",
+    "Capa semántica",
+    "Linaje",
+    "Reportes"
+   ],
+   "cta": "Hablemos de este caso"
+  }
+ ]
+}

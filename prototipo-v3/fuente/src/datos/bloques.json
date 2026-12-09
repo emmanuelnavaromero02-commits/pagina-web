@@ -1,0 +1,274 @@
+{
+ "sap": [
+  {
+   "id": "core",
+   "n": "Núcleo SAP",
+   "t": "Procesos en FI, CO, SD, MM, HCM, PS y PM",
+   "d": "El alcance del servicio cubre procesos SAP de finanzas, controlling, ventas, materiales, mantenimiento, proyectos y RR. HH., con cambios de integración controlados.",
+   "p": [
+    "Finanzas (FI) y Controlling (CO) para cierres y reportes.",
+    "Operaciones de Ventas (SD), Materiales (MM) y Mantenimiento (PM).",
+    "Proyectos (PS) y RR. HH. (HCM), con atención a los datos maestros.",
+    "Migraciones y soporte en ECC y S/4HANA con criterio funcional."
+   ],
+   "b": [
+    "ECC",
+    "S/4HANA",
+    "FI",
+    "CO",
+    "SD",
+    "MM",
+    "HCM",
+    "PS",
+    "PM"
+   ]
+  },
+  {
+   "id": "dev",
+   "n": "Desarrollo SAP",
+   "t": "ABAP, reportes, formularios, mejoras y flujos de trabajo",
+   "d": "Desarrollamos y evolucionamos objetos SAP como reportes, formularios, mejoras, conversiones, interfaces y flujos de trabajo, con atención a la mantenibilidad y la continuidad operativa.",
+   "p": [
+    "Reportes ABAP a medida con criterios de rendimiento.",
+    "Formularios y salidas (SmartForms, Adobe).",
+    "Mejoras (BAdIs, User Exits) sin modificar el núcleo.",
+    "Conversiones e interfaces controladas.",
+    "Flujos SAP para procesos asistidos."
+   ],
+   "b": [
+    "ABAP",
+    "ABAP/4",
+    "Reportes",
+    "Formularios",
+    "Mejoras",
+    "Conversiones",
+    "SAP Workflows"
+   ]
+  },
+  {
+   "id": "tech",
+   "n": "Integración técnica",
+   "t": "RFC, IDocs, BAPIs, SAP JCo, NetWeaver Gateway y APIs",
+   "d": "Conectamos SAP con aplicaciones internas y plataformas externas mediante RFC, IDocs, BAPIs, SAP JCo, Gateway, APIs REST/SOAP y contratos de integración explícitos.",
+   "p": [
+    "Llamadas síncronas y asíncronas mediante RFC y BAPIs.",
+    "Mensajería IDoc con monitoreo y reprocesamiento.",
+    "Servicios SAP expuestos mediante NetWeaver Gateway.",
+    "Conectores Java con SAP JCo 2 y 3 para aplicaciones internas.",
+    "APIs REST/SOAP sobre SAP con contratos versionados."
+   ],
+   "b": [
+    "RFC",
+    "IDocs",
+    "BAPIs",
+    "SAP JCo 2",
+    "SAP JCo 3",
+    "NetWeaver Gateway",
+    "SAP Mobile Platform",
+    "REST",
+    "SOAP"
+   ]
+  },
+  {
+   "id": "cloud-btp",
+   "n": "SAP Cloud y BTP",
+   "t": "Extensión de SAP a la nube con gobierno y trazabilidad",
+   "d": "Extendemos SAP a la nube con SAP BTP, SAP Cloud, HCI/CPI y servicios de integración, preservando el gobierno, la seguridad y la trazabilidad.",
+   "p": [
+    "Extensiones SAP fuera del núcleo mediante SAP BTP.",
+    "Integraciones de nube de SAP con HCI/CPI.",
+    "Flujos BTP y desarrollo CAP en Node/Java.",
+    "Aplicaciones Build / Apps integradas con la identidad SAP."
+   ],
+   "b": [
+    "SAP BTP",
+    "SAP Cloud",
+    "HCI / CPI",
+    "CAP",
+    "Workflow",
+    "Build / Apps"
+   ]
+  },
+  {
+   "id": "ops",
+   "n": "Gobierno y operaciones",
+   "t": "Solution Manager, ITSM, Change y Test Management",
+   "d": "También cubrimos la parte operativa: documentación de soluciones, gestión de cambios, pruebas, gestión de código a medida, ITSM y continuidad del servicio.",
+   "p": [
+    "Solution Documentation centralizada y mantenida.",
+    "ITSM y Change Management en Solution Manager.",
+    "Custom Code Management para reducir la deuda técnica.",
+    "Test Management para una regresión controlada.",
+    "Document Management y gobierno de salidas."
+   ],
+   "b": [
+    "SAP Solution Manager",
+    "Solution Documentation",
+    "ITSM",
+    "Change Management",
+    "Custom Code Management",
+    "Test Management",
+    "SAP Document Management"
+   ]
+  },
+  {
+   "id": "middleware",
+   "n": "Middleware",
+   "t": "Boomi, HCI/CPI, PI/PO, IBM WebSphere, MQ y APIs",
+   "d": "Diseñamos integraciones entre SAP y terceros mediante middleware empresarial como Boomi, HCI/CPI, PI/PO, IBM WebSphere y MQ, con monitoreo, manejo de errores, reprocesamiento y trazabilidad.",
+   "p": [
+    "Boomi para flujos de integración entre nube y on-premise.",
+    "SAP HCI/CPI y SAP PI/PO para integraciones centradas en SAP.",
+    "IBM WebSphere Application Server, Message Broker y MQ.",
+    "APIs REST/SOAP con contratos, versionado y monitoreo.",
+    "Manejo de errores, reprocesamiento y registro de auditoría por interfaz."
+   ],
+   "b": [
+    "Boomi",
+    "SAP HCI / CPI",
+    "SAP PI / PO",
+    "IBM WebSphere",
+    "IBM MQ",
+    "Message Broker",
+    "REST",
+    "SOAP"
+   ]
+  }
+ ],
+ "pistas": [
+  {
+   "id": "leadership",
+   "n": "Coordinación técnica",
+   "t": "Continuidad de entrega desde el alcance hasta la operación",
+   "d": "El enfoque propuesto conecta alcance, diseño de la solución, implementación, soporte y evolución bajo un mismo modelo de entrega.",
+   "p": [
+    "Coordinación técnica y diseño de soluciones empresariales.",
+    "Participación directa de responsables técnicos durante el alcance.",
+    "Organización de equipos multidisciplinarios.",
+    "Seguimiento de presupuesto y alcance contractual.",
+    "Continuidad técnica durante la implementación, el soporte y la evolución."
+   ]
+  },
+  {
+   "id": "factory",
+   "n": "Fábricas de software",
+   "t": "Operación continua, no proyectos aislados",
+   "d": "El modelo operativo puede combinar backlog priorizado, especialistas dedicados, QA, hoja de ruta y soporte evolutivo.",
+   "p": [
+    "Modelo de fábrica interno o externo según el proyecto.",
+    "Especialistas dedicados con un responsable de entrega.",
+    "Backlog priorizado y entregables acordados.",
+    "QA, documentación y despliegue controlados.",
+    "Soporte L2/L3 y backlog evolutivo."
+   ]
+  },
+  {
+   "id": "sap",
+   "n": "SAP e integración",
+   "t": "Núcleo, desarrollo, integración técnica y gobierno",
+   "d": "El alcance del servicio cubre módulos funcionales, desarrollo ABAP, middleware empresarial y gobierno con Solution Manager.",
+   "p": [
+    "Núcleo SAP en FI, CO, SD, MM, HCM, PS y PM.",
+    "Desarrollo ABAP, reportes, formularios, mejoras y flujos de trabajo.",
+    "Integración técnica con RFC, IDocs, BAPIs, SAP JCo y Gateway.",
+    "Middleware Boomi, HCI/CPI, PI/PO, IBM WebSphere y MQ.",
+    "Gobierno con Solution Manager, ITSM, Change y Test Management."
+   ]
+  },
+  {
+   "id": "ai-cloud",
+   "n": "IA, nube y datos",
+   "t": "Plataformas modernas conectadas a la operación",
+   "d": "La arquitectura propuesta puede combinar IA generativa, machine learning y AWS, Azure, GCP o SAP BTP con fuentes de datos empresariales.",
+   "p": [
+    "IA generativa con RAG corporativo y permisos por función.",
+    "Machine learning en producción con MLOps.",
+    "Arquitecturas en AWS, Azure, GCP y SAP BTP.",
+    "Bases de datos empresariales: SQL Server, Oracle, PostgreSQL, MySQL, DB2, Sybase y SAP HANA.",
+    "Reportes auditables y trazables hasta los datos de origen."
+   ]
+  }
+ ],
+ "ia": [
+  {
+   "id": "genai",
+   "n": "IA generativa",
+   "t": "LLM, RAG corporativo, permisos y trazabilidad",
+   "d": "Soluciones de IA generativa conectadas a datos privados mediante RAG, controles de acceso y trazabilidad. Sin chatbots ajenos al contexto del cliente.",
+   "p": [
+    "LLM basados en datos privados mediante RAG corporativo.",
+    "Respuestas con referencias y trazabilidad hasta la fuente.",
+    "Controles de acceso por función y dominio.",
+    "Despliegue en nube privada o VPC dedicada.",
+    "Evaluación continua de las respuestas."
+   ],
+   "b": [
+    "LLMs",
+    "RAG corporativo",
+    "Referencias",
+    "Permisos",
+    "Evaluación continua"
+   ]
+  },
+  {
+   "id": "ml",
+   "n": "Machine learning",
+   "t": "Predicción, clasificación y detección con MLOps",
+   "d": "Modelos en producción centrados en la operación: predicción, clasificación, detección de anomalías, monitoreo y evaluación continua.",
+   "p": [
+    "Predicción y clasificación sobre datos empresariales.",
+    "Detección de anomalías en procesos críticos.",
+    "Monitoreo de modelos en producción.",
+    "Evaluación continua y reentrenamiento.",
+    "MLOps operativo con monitoreo y despliegue controlado."
+   ],
+   "b": [
+    "ML",
+    "MLOps",
+    "Anomalías",
+    "Monitoreo",
+    "Reentrenamiento"
+   ]
+  },
+  {
+   "id": "assistants",
+   "n": "Asistentes internos",
+   "t": "Búsqueda, soporte y automatización basados en contexto privado",
+   "d": "Asistentes que apoyan a consultores y equipos internos sobre documentación, políticas y datos privados. IA vinculada al trabajo real, no al internet abierto.",
+   "p": [
+    "Búsqueda en la documentación interna.",
+    "Soporte para la mesa de ayuda funcional y técnica.",
+    "Consultas de procesos y políticas.",
+    "Resumen de información y reportes.",
+    "Automatización de tareas repetitivas."
+   ],
+   "b": [
+    "Búsqueda",
+    "Soporte interno",
+    "Resúmenes",
+    "Automatización"
+   ]
+  },
+  {
+   "id": "copilots",
+   "n": "Copilotos operativos",
+   "t": "Evidencia, decisiones y acciones bajo control",
+   "d": "OMEGA© reúne contexto operativo, explica hallazgos y prepara el siguiente paso para revisión y aprobación.",
+   "p": [
+    "Respuestas y hallazgos con evidencia.",
+    "Diferencias y riesgos destacados para revisión.",
+    "Informes preparados para la persona responsable.",
+    "Opciones organizadas antes de decidir.",
+    "Aprobación humana antes de acciones sensibles."
+   ],
+   "b": [
+    "Evidencia",
+    "Señales",
+    "Decisiones",
+    "Aprobaciones",
+    "Seguimiento",
+    "Control"
+   ]
+  }
+ ]
+}

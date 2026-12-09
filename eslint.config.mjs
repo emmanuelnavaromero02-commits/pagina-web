@@ -18,6 +18,8 @@ const config = [
       "infra/node_modules/**",
       "node_modules/**",
       "next-env.d.ts",
+      "prototipo-v2/**",
+      "prototipo-v3/**",
     ],
   },
   ...compat.extends("next/core-web-vitals", "next/typescript"),

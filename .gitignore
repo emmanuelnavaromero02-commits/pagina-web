@@ -36,3 +36,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Design prototypes: backups, raw footage, video masters and editing files stay on the local machine
+/prototipo-v3/respaldos/
+/prototipo-v3/medios/edicion/
+/prototipo-v3/medios/originales/
+/prototipo-v3/medios/editados/
+/prototipo-v3/medios/muestras/
+/prototipo-v3/medios/web-anterior/
+/prototipo-v3/medios/GUION*.md
