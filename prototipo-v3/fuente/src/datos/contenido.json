@@ -42,7 +42,7 @@
     "Hoja de ruta de evolución posterior a la puesta en producción, con revisiones acordadas.",
     "Registro de actividad diseñado para apoyar la revisión de auditoría."
    ],
-   "copilot": "En estos procesos, OMEGA© ayuda a reunir contexto, identificar diferencias o riesgos y preparar reportes o siguientes pasos para revisión humana."
+   "copilot": "En estos procesos, ΩΜΕΓΑ© ayuda a reunir contexto, identificar diferencias o riesgos y preparar reportes o siguientes pasos para revisión humana."
   },
   "software-factory/enterprise-portals": {
    "title": "Portales empresariales",
@@ -83,7 +83,7 @@
     "Manual de operaciones y transferencia al soporte L2.",
     "Línea base de rendimiento y accesibilidad (Core Web Vitals + WCAG)."
    ],
-   "copilot": "Dentro de un portal, OMEGA© ayuda a encontrar información relevante, entender pendientes y preparar solicitudes o respuestas para revisión y aprobación."
+   "copilot": "Dentro de un portal, ΩΜΕΓΑ© ayuda a encontrar información relevante, entender pendientes y preparar solicitudes o respuestas para revisión y aprobación."
   },
   "software-factory/internal-apps": {
    "title": "Aplicaciones internas",
@@ -124,7 +124,7 @@
     "Soporte L2 y evolución continua.",
     "Paquete de exportación para auditoría por ciclo."
    ],
-   "copilot": "OMEGA© puede resumir el estado de un proceso, señalar excepciones y preparar el siguiente paso para aprobación, manteniendo visible el contexto de la decisión."
+   "copilot": "ΩΜΕΓΑ© puede resumir el estado de un proceso, señalar excepciones y preparar el siguiente paso para aprobación, manteniendo visible el contexto de la decisión."
   },
   "software-factory/apis-microservices": {
    "title": "APIs y microservicios",
@@ -166,7 +166,7 @@
     "Kit de incorporación para nuevos equipos internos.",
     "Revisión de seguridad por API y configuración segura del entorno de ejecución."
    ],
-   "copilot": "OMEGA© ayuda a reunir información de distintos sistemas en una vista útil, explicar hallazgos y preparar acciones controladas para revisión."
+   "copilot": "ΩΜΕΓΑ© ayuda a reunir información de distintos sistemas en una vista útil, explicar hallazgos y preparar acciones controladas para revisión."
   },
   "software-factory/evolutionary-support": {
    "title": "Soporte y evolución",
@@ -206,7 +206,7 @@
     "Planes de migración cuando la plataforma necesita evolucionar.",
     "Reportes post-incidente con causa raíz y acciones correctivas."
    ],
-   "copilot": "OMEGA© ayuda a ordenar incidentes y cambios, mostrar el contexto disponible, identificar patrones recurrentes y preparar el seguimiento para revisión del equipo."
+   "copilot": "ΩΜΕΓΑ© ayuda a ordenar incidentes y cambios, mostrar el contexto disponible, identificar patrones recurrentes y preparar el seguimiento para revisión del equipo."
   },
   "sap-integrations/on-premise": {
    "title": "SAP On-Premise",
@@ -251,7 +251,7 @@
     "Soporte funcional y técnico L2/L3.",
     "Gobernanza de transportes y calendario de versiones."
    ],
-   "copilot": "OMEGA© ayuda a revisar cierres, conciliaciones, datos maestros y reportes, señala diferencias y prepara el siguiente paso para revisión."
+   "copilot": "ΩΜΕΓΑ© ayuda a revisar cierres, conciliaciones, datos maestros y reportes, señala diferencias y prepara el siguiente paso para revisión."
   },
   "sap-integrations/sap-cloud": {
    "title": "SAP Cloud",
@@ -292,7 +292,7 @@
     "Manual de operación para escenarios híbridos.",
     "SLA por interfaz y lógica de reprocesamiento."
    ],
-   "copilot": "OMEGA© reúne el contexto necesario para responder consultas de recursos humanos, proveedores o planificación y mostrar pendientes con claridad."
+   "copilot": "ΩΜΕΓΑ© reúne el contexto necesario para responder consultas de recursos humanos, proveedores o planificación y mostrar pendientes con claridad."
   },
   "sap-integrations/sap-btp": {
    "title": "SAP BTP",
@@ -334,7 +334,7 @@
     "Plan de operaciones y evolución posterior a la puesta en producción.",
     "Catálogo de extensiones side-by-side con responsables definidos."
    ],
-   "copilot": "OMEGA© ayuda a revisar solicitudes, validar información y preparar reportes o aprobaciones con evidencia visible."
+   "copilot": "ΩΜΕΓΑ© ayuda a revisar solicitudes, validar información y preparar reportes o aprobaciones con evidencia visible."
   },
   "sap-integrations/abap-rfc-idocs": {
    "title": "ABAP / RFC / IDocs",
@@ -378,7 +378,7 @@
     "Endpoints OData / REST expuestos mediante NetWeaver Gateway.",
     "Reporte de revisión y corrección del rendimiento."
    ],
-   "copilot": "OMEGA© ayuda a entender el estado de los intercambios con SAP, señalar errores y preparar el seguimiento para el equipo responsable."
+   "copilot": "ΩΜΕΓΑ© ayuda a entender el estado de los intercambios con SAP, señalar errores y preparar el seguimiento para el equipo responsable."
   },
   "sap-integrations/middleware": {
    "title": "Middleware empresarial",
@@ -420,7 +420,7 @@
     "Manual de operación y plan de rotación de guardias.",
     "Backlog de migración para integraciones frágiles punto a punto."
    ],
-   "copilot": "OMEGA© ayuda a identificar mensajes pendientes, explicar incidencias y preparar acciones de seguimiento sujetas a revisión."
+   "copilot": "ΩΜΕΓΑ© ayuda a identificar mensajes pendientes, explicar incidencias y preparar acciones de seguimiento sujetas a revisión."
   },
   "sap-integrations/third-party": {
    "title": "Sistemas de terceros",
@@ -461,7 +461,7 @@
     "Traspaso de operaciones a equipos de soporte.",
     "Plan de retiro de integraciones retiradas."
    ],
-   "copilot": "OMEGA© reúne contexto entre SAP y otras plataformas para comparar información, explicar diferencias y apoyar una decisión."
+   "copilot": "ΩΜΕΓΑ© reúne contexto entre SAP y otras plataformas para comparar información, explicar diferencias y apoyar una decisión."
   },
   "sap-integrations/successfactors": {
    "title": "SAP SuccessFactors",
@@ -480,7 +480,7 @@
     "Validación de datos maestros entre SuccessFactors y SAP HCM.",
     "Visibilidad de la estructura organizacional en múltiples unidades de negocios.",
     "Distribución del catálogo de puestos y funciones a sistemas dependientes.",
-    "Analítica de recursos humanos consumida por OMEGA© para consultas asistidas.",
+    "Analítica de recursos humanos consumida por ΩΜΕΓΑ© para consultas asistidas.",
     "Integración del ciclo de vida del empleado entre los sistemas de contratación y retiro."
    ],
    "capabilities": [
@@ -501,7 +501,7 @@
     "Manual de operaciones para equipos de soporte de recursos humanos.",
     "Reporte trazable de cambios en los datos maestros para revisión de auditoría."
    ],
-   "copilot": "OMEGA© ayuda a responder consultas de recursos humanos, resumir pendientes y preparar solicitudes para revisión por la persona responsable."
+   "copilot": "ΩΜΕΓΑ© ayuda a responder consultas de recursos humanos, resumir pendientes y preparar solicitudes para revisión por la persona responsable."
   },
   "sap-integrations/sap-hcm": {
    "title": "SAP HCM On-Premise",
@@ -520,7 +520,7 @@
     "Reportes de ausencias y evaluación de tiempos para operaciones.",
     "Validación de centro de costos/posición contra datos maestros de finanzas.",
     "Exportación de la jerarquía de responsables a sistemas de identidad y acceso.",
-    "Reporte operativo de recursos humanos consumido por OMEGA©.",
+    "Reporte operativo de recursos humanos consumido por ΩΜΕΓΑ©.",
     "Hoja de ruta de migración por fases de SAP HCM a SuccessFactors."
    ],
    "capabilities": [
@@ -542,7 +542,7 @@
     "Plan de migración hacia SuccessFactors cuando corresponda.",
     "Reporte de alineación de centros de costos entre HCM y finanzas."
    ],
-   "copilot": "OMEGA© ayuda a entender información de plantilla, ausencias y organización sin exigir al usuario conocer la estructura técnica del sistema."
+   "copilot": "ΩΜΕΓΑ© ayuda a entender información de plantilla, ausencias y organización sin exigir al usuario conocer la estructura técnica del sistema."
   },
   "cloud-data/aws": {
    "title": "AWS",
@@ -584,7 +584,7 @@
     "Manual de operación para respuesta a incidentes.",
     "Línea base de seguridad alineada con las políticas corporativas."
    ],
-   "copilot": "En operaciones sobre AWS, OMEGA© ayuda a reunir alertas y contexto, explicar qué requiere atención y preparar el seguimiento para aprobación."
+   "copilot": "En operaciones sobre AWS, ΩΜΕΓΑ© ayuda a reunir alertas y contexto, explicar qué requiere atención y preparar el seguimiento para aprobación."
   },
   "cloud-data/azure": {
    "title": "Azure",
@@ -625,7 +625,7 @@
     "Manual de operación para las cargas de trabajo corporativas.",
     "Política por entorno y línea base de seguridad."
    ],
-   "copilot": "En entornos Azure, OMEGA© ayuda a responder preguntas operativas, resumir evidencia y preparar acciones sin perder el control de acceso."
+   "copilot": "En entornos Azure, ΩΜΕΓΑ© ayuda a responder preguntas operativas, resumir evidencia y preparar acciones sin perder el control de acceso."
   },
   "cloud-data/gcp": {
    "title": "Google Cloud (GCP)",
@@ -665,7 +665,7 @@
     "Tableros de costos y gobernanza.",
     "Capa analítica documentada con linaje hasta la fuente."
    ],
-   "copilot": "OMEGA© ayuda al equipo directivo a revisar información operativa y analítica, entender cambios y decidir con evidencia."
+   "copilot": "ΩΜΕΓΑ© ayuda al equipo directivo a revisar información operativa y analítica, entender cambios y decidir con evidencia."
   },
   "cloud-data/databases": {
    "title": "Bases de datos empresariales",
@@ -685,7 +685,7 @@
     "Validación de la calidad de los datos entre la base de datos de origen y los reportes.",
     "Migración de una base de datos local a un motor administrado en la nube.",
     "Verificaciones de coherencia de los datos maestros en todos los sistemas empresariales.",
-    "Fuente de conocimiento respaldada por base de datos para OMEGA©."
+    "Fuente de conocimiento respaldada por base de datos para ΩΜΕΓΑ©."
    ],
    "capabilities": [
     "MS SQL Server",
@@ -708,7 +708,7 @@
     "Manual de operación para copias de seguridad, recuperación y ajuste.",
     "Línea base de rendimiento y recomendaciones de indexación."
    ],
-   "copilot": "OMEGA© ayuda a responder preguntas sobre información corporativa, señalar discrepancias y conservar el contexto revisado."
+   "copilot": "ΩΜΕΓΑ© ayuda a responder preguntas sobre información corporativa, señalar discrepancias y conservar el contexto revisado."
   },
   "cloud-data/data-pipelines": {
    "title": "Canalizaciones de datos",
@@ -728,7 +728,7 @@
     "Pipeline de conciliación financiera con actualización diaria.",
     "Actualización de datos operativos que alimentan los tableros de todos los sistemas.",
     "Controles de calidad que condicionan la publicación de reportes posteriores.",
-    "Datos listos para OMEGA©, con camino hasta la fuente."
+    "Datos listos para ΩΜΕΓΑ©, con camino hasta la fuente."
    ],
    "capabilities": [
     "ETL / ELT",
@@ -748,7 +748,7 @@
     "Plan de traspaso de operaciones y rotación de guardias.",
     "Catálogo de pipelines con responsables por capa."
    ],
-   "copilot": "OMEGA© ayuda a explicar por qué cambió una cifra, muestra la evidencia disponible y señala qué debe revisarse."
+   "copilot": "ΩΜΕΓΑ© ayuda a explicar por qué cambió una cifra, muestra la evidencia disponible y señala qué debe revisarse."
   },
   "cloud-data/reporting": {
    "title": "Reportes trazables",
@@ -768,7 +768,7 @@
     "Seguimiento del desempeño de las operaciones con tiempos de ciclo y SLA.",
     "Paquete de reportes para el consejo directivo con trazabilidad por cifra.",
     "Paquete de reportes con evidencia de origen para revisión de auditoría.",
-    "Reportes preparados por OMEGA©, con sus fuentes."
+    "Reportes preparados por ΩΜΕΓΑ©, con sus fuentes."
    ],
    "capabilities": [
     "Power BI",
@@ -787,7 +787,7 @@
     "Política de gobernanza y mapa de responsables.",
     "Acuerdos de actualización y SLA por reporte."
    ],
-   "copilot": "OMEGA© ayuda a interpretar indicadores con las definiciones acordadas, explicar variaciones y preparar resúmenes para decisión."
+   "copilot": "ΩΜΕΓΑ© ayuda a interpretar indicadores con las definiciones acordadas, explicar variaciones y preparar resúmenes para decisión."
   },
   "enterprise-ai/generative-ai": {
    "title": "IA generativa",
@@ -827,7 +827,7 @@
     "Manual de operación y cadencia de actualización.",
     "Patrón de cita y especificación de formato de respuesta."
    ],
-   "copilot": "OMEGA© responde preguntas, resume evidencia y prepara documentos o siguientes pasos para revisión y aprobación."
+   "copilot": "ΩΜΕΓΑ© responde preguntas, resume evidencia y prepara documentos o siguientes pasos para revisión y aprobación."
   },
   "enterprise-ai/machine-learning": {
    "title": "Aprendizaje automático",
@@ -867,7 +867,7 @@
     "Manual de operación y plan de rollback.",
     "Reporte de evaluación frente a KPI de negocio."
    ],
-   "copilot": "OMEGA© presenta predicciones junto con su contexto, señala riesgos y ayuda a comparar opciones antes de decidir."
+   "copilot": "ΩΜΕΓΑ© presenta predicciones junto con su contexto, señala riesgos y ayuda a comparar opciones antes de decidir."
   },
   "enterprise-ai/intelligent-automation": {
    "title": "Automatización inteligente",
@@ -906,7 +906,7 @@
     "Traspaso de operaciones y gobernanza.",
     "Tablero de KPI por flujo."
    ],
-   "copilot": "OMEGA© es el lugar natural para la automatización asistida: prepara la acción, muestra la evidencia y espera la aprobación humana."
+   "copilot": "ΩΜΕΓΑ© es el lugar natural para la automatización asistida: prepara la acción, muestra la evidencia y espera la aprobación humana."
   },
   "enterprise-ai/internal-assistants": {
    "title": "Asistentes internos",
@@ -945,7 +945,7 @@
     "Manual de operación y cadencia de actualización.",
     "Tablero de métricas de adopción."
    ],
-   "copilot": "OMEGA© responde consultas internas, resume información y prepara acciones de seguimiento cuando el proceso requiere algo más que una respuesta."
+   "copilot": "ΩΜΕΓΑ© responde consultas internas, resume información y prepara acciones de seguimiento cuando el proceso requiere algo más que una respuesta."
   },
   "enterprise-ai/operational-copilots": {
    "title": "Agentes de Decisión IA",
@@ -985,7 +985,7 @@
     "Guía de operación y plan de evolución.",
     "Tablero de adopción y uso cuando forme parte del alcance."
    ],
-   "copilot": "OMEGA© convierte información dispersa en evidencia, escenarios y acciones controladas para que el equipo decida con claridad."
+   "copilot": "ΩΜΕΓΑ© convierte información dispersa en evidencia, escenarios y acciones controladas para que el equipo decida con claridad."
   },
   "industrias/finance": {
    "title": "Finanzas",
@@ -1026,7 +1026,7 @@
     "Registro de actividad trazable por ciclo para revisión de auditoría.",
     "Tableros de flujo de efectivo y margen."
    ],
-   "copilot": "OMEGA© puede apoyar consultas financieras, identificar partidas sin conciliar y preparar borradores de variaciones con trazabilidad y aprobación previa a cualquier acción."
+   "copilot": "ΩΜΕΓΑ© puede apoyar consultas financieras, identificar partidas sin conciliar y preparar borradores de variaciones con trazabilidad y aprobación previa a cualquier acción."
   },
   "industrias/operations": {
    "title": "Operaciones",
@@ -1066,7 +1066,7 @@
     "Registro de actividad por proceso crítico.",
     "Análisis de cuellos de botella y tiempos de ciclo."
    ],
-   "copilot": "OMEGA© puede presentar el estado operativo actual, la última ejecución correcta y el contexto de error, y preparar acciones para aprobación del operador."
+   "copilot": "ΩΜΕΓΑ© puede presentar el estado operativo actual, la última ejecución correcta y el contexto de error, y preparar acciones para aprobación del operador."
   },
   "industrias/hr-payroll": {
    "title": "recursos humanos / Nómina",
@@ -1086,7 +1086,7 @@
     "Visibilidad de la estructura organizacional para la dirección.",
     "Validación de datos maestros en HCM y SuccessFactors.",
     "Nómina conectada con finanzas y reportes.",
-    "Consultas de recursos humanos asistidas con OMEGA©."
+    "Consultas de recursos humanos asistidas con ΩΜΕΓΑ©."
    ],
    "capabilities": [
     "SAP HCM",
@@ -1106,7 +1106,7 @@
     "Manual de operaciones para soporte de recursos humanos.",
     "Reporte de alineación de posición/centros de costos."
    ],
-   "copilot": "OMEGA© ayuda a responder consultas de recursos humanos, resumir pendientes y preparar solicitudes para revisión responsable."
+   "copilot": "ΩΜΕΓΑ© ayuda a responder consultas de recursos humanos, resumir pendientes y preparar solicitudes para revisión responsable."
   },
   "industrias/executive-reporting": {
    "title": "Reportes ejecutivos",
@@ -1125,7 +1125,7 @@
     "Monitoreo del estado actual de KPI estratégicos.",
     "Pronóstico y gestión del desempeño.",
     "Generación del paquete para el consejo con trazabilidad por cifra.",
-    "Preguntas y respuestas ejecutivas sobre datos gobernados a través de OMEGA©.",
+    "Preguntas y respuestas ejecutivas sobre datos gobernados a través de ΩΜΕΓΑ©.",
     "Visibilidad estratégica en todas las áreas de negocio."
    ],
    "capabilities": [
@@ -1146,7 +1146,7 @@
     "Mapa de gobernanza y responsables.",
     "Plantilla del paquete para el consejo por ciclo."
    ],
-   "copilot": "OMEGA© ayuda a responder preguntas ejecutivas, explicar variaciones y presentar evidencia con las mismas definiciones de negocio acordadas."
+   "copilot": "ΩΜΕΓΑ© ayuda a responder preguntas ejecutivas, explicar variaciones y presentar evidencia con las mismas definiciones de negocio acordadas."
   },
   "industrias/sap-integrations": {
    "title": "Integraciones SAP",
@@ -1187,7 +1187,7 @@
     "Manual de operación y rotación de guardia.",
     "Hoja de ruta para retirar sistemas anteriores."
    ],
-   "copilot": "OMEGA© ayuda a consultar el estado de procesos entre SAP y otras plataformas, explicar diferencias y preparar seguimientos controlados."
+   "copilot": "ΩΜΕΓΑ© ayuda a consultar el estado de procesos entre SAP y otras plataformas, explicar diferencias y preparar seguimientos controlados."
   },
   "industrias/process-automation": {
    "title": "Automatización de procesos",
@@ -1226,7 +1226,7 @@
     "Traspaso de gobierno y operaciones.",
     "Tablero de adopción y uso."
    ],
-   "copilot": "OMEGA© es el lugar natural para la automatización asistida: propone la acción, muestra la evidencia y espera la aprobación humana antes de que suceda algo."
+   "copilot": "ΩΜΕΓΑ© es el lugar natural para la automatización asistida: propone la acción, muestra la evidencia y espera la aprobación humana antes de que suceda algo."
   },
   "industrias/internal-support": {
    "title": "Soporte interno",
@@ -1266,7 +1266,7 @@
     "Manual de operación y cadencia de mejora continua.",
     "Asistente de respuesta de primera línea conectado a la base de conocimientos."
    ],
-   "copilot": "OMEGA© puede actuar como soporte de primera línea: respondiendo preguntas sobre documentación y procesos con citas y pasando lo demás a una persona con el contexto completo."
+   "copilot": "ΩΜΕΓΑ© puede actuar como soporte de primera línea: respondiendo preguntas sobre documentación y procesos con citas y pasando lo demás a una persona con el contexto completo."
   },
   "industrias/data-governance": {
    "title": "Gobernanza de datos",
@@ -1286,7 +1286,7 @@
     "Base de datos en capas Bronze / Silver / Gold.",
     "Linaje de un extremo a otro desde KPI hasta el evento de origen.",
     "Evidencia trazable para revisiones de cumplimiento y gobernanza.",
-    "Contexto gobernado para respuestas y decisiones verificables con OMEGA©."
+    "Contexto gobernado para respuestas y decisiones verificables con ΩΜΕΓΑ©."
    ],
    "capabilities": [
     "Diccionario común",
@@ -1306,7 +1306,7 @@
     "Manual de operaciones para administradores de datos.",
     "Paquete de evidencia listo para auditoría por revisión de gobernanza."
    ],
-   "copilot": "OMEGA© ayuda a responder con definiciones acordadas, mostrar la evidencia disponible y conservar el contexto necesario para revisión."
+   "copilot": "ΩΜΕΓΑ© ayuda a responder con definiciones acordadas, mostrar la evidencia disponible y conservar el contexto necesario para revisión."
   }
  },
  "dominios": [
@@ -2187,7 +2187,7 @@
    "description": "Combinamos IA generativa, agentes especializados, modelos cuantitativos, automatización y software a la medida sobre datos gobernados. La autoridad permanece en las personas y cada resultado conserva contexto y evidencia.",
    "services": [
     {
-     "title": "OMEGA©",
+     "title": "ΩΜΕΓΑ©",
      "description": "Vuelve tus datos conocimiento por temas: indicadores de lo que ya pasó, predicciones de lo que puede pasar, una mesa de decisión con la causa raíz, su evidencia y las alternativas, y cada decisión vigilada hasta ver si funcionó.",
      "outcomes": [
       "Decisión explicable",

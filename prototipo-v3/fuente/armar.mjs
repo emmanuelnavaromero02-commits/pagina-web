@@ -33,7 +33,8 @@ fs.writeFileSync(path.join(sale, 'app.js'), r.outputFiles[0].text);
 
 // ---------- página ----------
 let css = fs.readFileSync(path.join(aqui, 'estilos.css'), 'utf8');
-const ff = [['Archivo', 'archivo'], ['Archivo Ancha', 'archivo-ancha'], ['Archivo Angosta', 'archivo-angosta']].map(([n, f]) => `@font-face{font-family:"${n}";src:url(data:font/woff2;base64,${b64(f + '.woff2')}) format("woff2");font-weight:100 900;font-display:block}`).join('\n');
+const ff = [['Archivo', 'archivo'], ['Archivo Ancha', 'archivo-ancha'], ['Archivo Angosta', 'archivo-angosta']].map(([n, f]) => `@font-face{font-family:"${n}";src:url(data:font/woff2;base64,${b64(f + '.woff2')}) format("woff2");font-weight:100 900;font-display:block}
+@font-face{font-family:"${n}";src:url(data:font/woff2;base64,${b64(f + '-griego.woff2')}) format("woff2");font-weight:100 900;font-display:block;unicode-range:U+0391,U+0393,U+0395,U+039C,U+03A9}`).join('\n');
 css = css.replace('/*FUENTES*/', ff); if (!process.env.SUELTO) css = (await esbuild.transform(css, { loader: 'css', minify: true })).code;
 let h = fs.readFileSync(path.join(aqui, 'base.html'), 'utf8');
 const pon = (k, v) => { h = h.split(k).join(v); };

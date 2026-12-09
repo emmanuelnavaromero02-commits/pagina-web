@@ -1,4 +1,4 @@
-// Telón entre páginas, franjas que se voltean y la escena de OMEGA©.
+// Telón entre páginas, franjas que se voltean y la escena de ΩΜΕΓΑ©.
 import { Persiana, fij, suave, entre, mez, azar, rgb } from './muro.js';
 import { lienzo, medirFrase, C, F } from './lienzos.js';
 import { cubre, carga } from './fotos.js';

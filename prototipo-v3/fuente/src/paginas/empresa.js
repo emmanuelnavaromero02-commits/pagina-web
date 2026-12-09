@@ -53,9 +53,9 @@ ${empieza('¿Qué experiencia te hace falta?', 'Dinos qué sistema y qué proble
   esc: { franjas: () => new Bandas({ filas: EXP, arriba: (m) => m.movil ? 148 : Math.max(168, m.h * .2) }) }, listo(raiz, S) { franjasListo(raiz, S.escena('franjas')); },
 };
 
-const AREAS = ['Software Factory©', 'Integración empresarial', 'Nube y datos gobernados', 'IA operacional', 'OMEGA©', 'Software Factory© 2', 'Diagnóstico inicial'];
+const AREAS = ['Software Factory©', 'Integración empresarial', 'Nube y datos gobernados', 'IA operacional', 'ΩΜΕΓΑ©', 'Software Factory© 2', 'Diagnóstico inicial'];
 // el área se llena sola según la página de la que vienes
-const areaDe = (r = '') => r.startsWith('/software-factory-2') ? 'Software Factory© 2' : /^\/(plataforma|decision-7)/.test(r) ? 'OMEGA©' : /software-factory|fabrica/.test(r) ? 'Software Factory©' : /integrations|sap-erp|servicios\/sap/.test(r) ? 'Integración empresarial' : /cloud-data|nube/.test(r) ? 'Nube y datos gobernados' : /enterprise-ai|\/ia$/.test(r) ? 'IA operacional' : 'Diagnóstico inicial';
+const areaDe = (r = '') => r.startsWith('/software-factory-2') ? 'Software Factory© 2' : /^\/(plataforma|decision-7)/.test(r) ? 'ΩΜΕΓΑ©' : /software-factory|fabrica/.test(r) ? 'Software Factory©' : /integrations|sap-erp|servicios\/sap/.test(r) ? 'Integración empresarial' : /cloud-data|nube/.test(r) ? 'Nube y datos gobernados' : /enterprise-ai|\/ia$/.test(r) ? 'IA operacional' : 'Diagnóstico inicial';
 const campo = (id, t, x = '', op = '') => `<p class="campo"><label for="c-${id}">${t}${op ? ` <span>${op}</span>` : ''}</label><input id="c-${id}" name="${id}" ${x}></p>`;
 const contacto = {
   titulo: 'Contacto', color: '#050A14', fotos: ['tierra'], clase: 'contacto',

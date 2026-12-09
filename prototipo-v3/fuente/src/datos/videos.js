@@ -3,7 +3,7 @@
 // ancho: en celular se ve completo en 16:9 (lleva pantallas que no se deben recortar).
 // Se genera con medios/edicion/videosjs.py a partir de medios/edicion/edl/*.json.
 export const VIDEOS = {
-  entrada: { ya: true, ancho: true, t: 'Software Factory© y OMEGA©, en dos minutos', d: 'Luz que viaja por una fibra y capas de datos; después, cómo sale un desarrollo con agentes de IA unidos por un mismo hilo: especificación, código ABAP, app Fiori, integración en la nube, pruebas comprobadas en el sistema y entrega; todo lo que entrega la fábrica; y la revelación de OMEGA©: tus datos vueltos conocimiento, predicciones de modelos reales, mesa de decisión y un agente que vigila cada decisión. Música orquestal.', sub: [
+  entrada: { ya: true, ancho: true, t: 'Software Factory© y ΩΜΕΓΑ©, en dos minutos', d: 'Luz que viaja por una fibra y capas de datos; después, cómo sale un desarrollo con agentes de IA unidos por un mismo hilo: especificación, código ABAP, app Fiori, integración en la nube, pruebas comprobadas en el sistema y entrega; todo lo que entrega la fábrica; y la revelación de ΩΜΕΓΑ©: tus datos vueltos conocimiento, predicciones de modelos reales, mesa de decisión y un agente que vigila cada decisión. Música orquestal.', sub: [
     [1.2, 3.7, 'Every company runs on what it knows.', 'Toda empresa funciona con lo que sabe.'],
     [4.4, 6.6, 'Most of it is waiting.', 'Casi todo está esperando.'],
     [7.45, 9.35, 'We turn it into software.', 'Lo convertimos en software.'],
@@ -25,7 +25,7 @@ export const VIDEOS = {
     [68.85, 72.6, 'All on one thread that never breaks.', 'Todos en un mismo hilo que nunca se corta.'],
     [73, 75.1, 'Within your rules.', 'Dentro de tus reglas.'],
     [76.2, 78.1, 'And when it’s time to decide...', 'Y cuando toca decidir...'],
-    [78.95, 81.3, 'this is OMEGA©.', 'esto es OMEGA©.'],
+    [78.95, 81.3, 'this is ΩΜΕΓΑ©.', 'esto es ΩΜΕΓΑ©.'],
     [85.6, 88.95, 'Your data, from every system, becomes knowledge.', 'Tus datos, de todos tus sistemas, se vuelven conocimiento.'],
     [89.8, 92.9, 'Predictions come from real models, not guesses.', 'Las predicciones salen de modelos reales, no de suposiciones.'],
     [94.8, 96.35, 'What happened.', 'Lo que pasó.'],
@@ -62,10 +62,10 @@ export const VIDEOS = {
     [9.25, 13, 'All on one thread that never breaks.', 'Todos en un mismo hilo que nunca se corta.'],
     [13.35, 15.6, 'Within your rules.', 'Dentro de tus reglas.'],
   ] },
-  plataforma: { ya: true, ancho: true, t: 'OMEGA© por dentro: de tus datos a la decisión', d: 'Miles de cifras que nadie alcanza a leer y un infinito que se vuelve OMEGA©. Capa por capa: conexión a tus sistemas, datos validados contra su origen, conocimiento, temas, indicadores y predicciones de modelos reales. La revisión de cada proyecto cada mes con señales, un caso abierto con su evidencia, la mesa de decisión, la aprobación de dos personas, el agente que vigila cada decisión y cada empresa viendo solo lo suyo. Nube, datos, integraciones e IA en un solo lugar. Datos ilustrativos. Música orquestal.', sub: [
+  plataforma: { ya: true, ancho: true, t: 'ΩΜΕΓΑ© por dentro: de tus datos a la decisión', d: 'Miles de cifras que nadie alcanza a leer y un infinito que se vuelve ΩΜΕΓΑ©. Capa por capa: conexión a tus sistemas, datos validados contra su origen, conocimiento, temas, indicadores y predicciones de modelos reales. La revisión de cada proyecto cada mes con señales, un caso abierto con su evidencia, la mesa de decisión, la aprobación de dos personas, el agente que vigila cada decisión y cada empresa viendo solo lo suyo. Nube, datos, integraciones e IA en un solo lugar. Datos ilustrativos. Música orquestal.', sub: [
     [0.65, 4.2, 'Every month, your systems produce thousands of numbers.', 'Cada mes, tus sistemas producen miles de cifras.'],
     [4.85, 6.7, 'No one has time to read them all.', 'Nadie tiene tiempo de leerlas todas.'],
-    [12.3, 13.4, 'OMEGA© does.', 'OMEGA© sí.'],
+    [12.3, 13.4, 'ΩΜΕΓΑ© does.', 'ΩΜΕΓΑ© sí.'],
     [18.45, 23.1, 'Layer by layer: connected, cleaned and checked against the source.', 'Capa por capa: conectados, limpios y validados contra su origen.'],
     [23.55, 25, 'Only real data.', 'Solo datos reales.'],
     [25.6, 29.1, 'Your data, from every system, becomes knowledge.', 'Tus datos, de todos tus sistemas, se vuelven conocimiento.'],
@@ -84,7 +84,7 @@ export const VIDEOS = {
     [75.1, 79.3, 'Each company, each team, sees only what’s theirs.', 'Cada empresa y cada área ve solo lo suyo.'],
     [79.7, 83.4, 'Cloud, data, integrations and AI.', 'Nube, datos, integraciones e IA.'],
     [84.6, 86.3, 'All in one place.', 'Todo en un solo lugar.'],
-    [87.65, 88.55, 'OMEGA©.', 'OMEGA©.'],
+    [87.65, 88.55, 'ΩΜΕΓΑ©.', 'ΩΜΕΓΑ©.'],
     [89.25, 92.9, 'From data to decisions that never get lost.', 'De los datos a decisiones que no se pierden.'],
   ] },
   sf2: { ya: true, ancho: true, t: 'Software Factory© 2, próximamente: muchos requerimientos a la vez, sin perder el hilo', d: 'Las capas de la Software Factory© 1 con su compuerta; luego lo que trae la 2, que llega próximamente: un coordinador reparte un agente de IA por requerimiento, todos en un mismo hilo. El flujo de ABAP del pedido a un paquete listo para transporte, cada cambio releído en el sistema, ocho aplicaciones a la vez, solo sube lo tuyo y lo autoriza una persona, las capas que la 2 agrega encima de la 1 y lo próximo: aprendizaje y autonomía. Música orquestal.', sub: [

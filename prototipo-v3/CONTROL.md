@@ -151,6 +151,24 @@ Orden de Emmanuel: que no se vean en grande los textos de «demostración», «d
 - **Videos:** no se tocaron.
 - **Comprobado en Chrome:** 24 páginas sin esos textos en grande y sin errores.
 
+## ΩΜΕΓΑ© en griego (9 de diciembre de 2026)
+
+Orden de Emmanuel: el nombre se escribe en griego, como en el logo, en toda la página: **ΩΜΕΓΑ©**, no «OMEGA».
+
+- **Texto:** cambió en 80 lugares de la fuente: menú, textos, títulos de pestaña, formulario de contacto y subtítulos de los videos. En la página armada no queda ningún «OMEGA» en letras latinas (revisadas 24 páginas en Chrome, en computadora y en celular, sin errores).
+- **Letra:** Archivo no trae letras griegas, así que se hicieron Ω, Μ, Ε, Γ y Α con el mismo dibujo de Archivo:
+  - Μ, Ε y Α son las mismas formas que M, E y A;
+  - Γ es la L volteada, con el espacio que la letra usa para «FA»;
+  - Ω es la U volteada, con pies.
+  - Están en `fuente/recursos/archivo-griego.woff2`, `archivo-ancha-griego.woff2` y `archivo-angosta-griego.woff2` (unos 2 KB cada una). La página las usa solo para esas cinco letras.
+- **Video «ΩΜΕΓΑ© por dentro»:** el título «OMEGA©, capa por capa» ahora dice «ΩΜΕΓΑ©, capa por capa». Solo se volvió a grabar esa pantalla y a armar el video; lo demás quedó igual. Las otras pantallas del video ya usaban el logo en griego.
+- **Video de entrada:** su imagen ya usaba el logo en griego. Sus subtítulos del archivo maestro decían «esto es OMEGA©» y se corrigieron sin volver a codificar: la imagen y el sonido quedaron idénticos (misma huella). En la página, los subtítulos salen del código y ya estaban en griego.
+- **Archivos de edición:** los guiones de armado (`armar_omega2.py`, `armar_edl2.py`, `marcas.py`) y las listas de edición (`edl/*.json`) ya escriben ΩΜΕΓΑ©. Comprobado: al volver a generar `videos.js` sale igual al de la página, así que «OMEGA» no regresa.
+- **Versión anterior del video de ΩΜΕΓΑ:** `omega-1080`, sin uso desde el 8 de diciembre; sus archivos se dejaron como estaban.
+- **Respaldo de antes:** `respaldos/antes-omega-griego-2026-12-09/`.
+- **En GitHub:** subido a `main` el 9 de diciembre de 2026, por orden de Emmanuel.
+- **Sin cambio:** los nombres internos siguen igual (la clase `omega-logo`, el archivo `omega.webp` y la ruta `#/plataforma`).
+
 ## En GitHub (8 de diciembre de 2026)
 
 - **Dónde está:** en `github.com/emmanuelnavaromero02-commits/pagina-web`, rama `main`. Es la única rama y el repositorio es público.

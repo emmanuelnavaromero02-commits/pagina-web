@@ -134,12 +134,12 @@ function renace() {
   vigila(); act = null; ultVis = false; des = 0; const r = rutaAct; rutaAct = null; monta(r, true); scrollTo({ top: y, behavior: 'instant' }); ensucia();
 }
 async function inicia() {
-  await Promise.race([Promise.all(['Archivo', '"Archivo Ancha"', '"Archivo Angosta"'].map((f) => document.fonts.load('800 20px ' + f, 'aá«2'))), new Promise((r) => setTimeout(r, 2500))]); 
+  await Promise.race([Promise.all(['Archivo', '"Archivo Ancha"', '"Archivo Angosta"'].map((f) => document.fonts.load('800 20px ' + f, 'aá«2Ω'))), new Promise((r) => setTimeout(r, 2500))]); 
   try { S.m = new Muro(can, { movil: innerWidth <= 800, quieto: S.quieto }); S.m.mide(innerWidth, can.clientHeight || innerHeight, dpr()); } catch (e) { S.m = null; html.classList.add('sin-muro'); }
   if (S.quieto) html.classList.add('quieto'); if (S.m) vigila();
   const P0 = busca(lee() || '/'); await carga(P0.primeras ?? P0.fotos); monta(lee() || '/', true); html.classList.add('listo'); u = performance.now(); requestAnimationFrame(cuadro); let tm; addEventListener('resize', () => { clearTimeout(tm); tm = setTimeout(mideTodo, 120); });
 }
-// ---------- el © de software registrado (OMEGA©, Software Factory©): chiquito y arriba, en cualquier texto que se pinte ----------
+// ---------- el © de software registrado (ΩΜΕΓΑ©, Software Factory©): chiquito y arriba, en cualquier texto que se pinte ----------
 function marcasC(r0) {
   const w = document.createTreeWalker(r0, NodeFilter.SHOW_TEXT, { acceptNode: (n) => (n.data.includes('©') && n.parentElement && !n.parentElement.closest('.regc,script,style,textarea,option,title,svg') ? 1 : 3) });
   const L = []; while (w.nextNode()) L.push(w.currentNode);

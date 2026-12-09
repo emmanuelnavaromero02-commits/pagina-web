@@ -1,4 +1,4 @@
-// OMEGA© (con sus subpáginas) y Software Factory© 2.
+// ΩΜΕΓΑ© (con sus subpáginas) y Software Factory© 2.
 import { placa, bot, enl } from '../dom.js';
 import { Ficha } from '../escenas.js';
 import { Bandas, Decide } from '../escenas2.js';
@@ -21,17 +21,17 @@ const SUB = [
   { k: 'security', t: 'Seguridad', s: 'Quién ve qué. Y quién lo autorizó.', foto: 'torre' },
   { k: 'pilot', t: 'Piloto', s: 'Primero pruébalo en uno.', foto: 'volcan' },
 ].map((q) => ({ ...q, h: '#/plataforma/' + q.k }));
-const prox = (k) => { const i = SUB.findIndex((q) => q.k === k), s = SUB[(i + 1) % SUB.length]; return sigue({ h: s.h, t: s.t, s: s.s, foto: s.foto, de: 'OMEGA©', otras: [['OMEGA©', '#/plataforma'], ...SUB.filter((q) => q.k !== k && q !== s).map((q) => [q.t.toLowerCase(), q.h])] }); };
+const prox = (k) => { const i = SUB.findIndex((q) => q.k === k), s = SUB[(i + 1) % SUB.length]; return sigue({ h: s.h, t: s.t, s: s.s, foto: s.foto, de: 'ΩΜΕΓΑ©', otras: [['ΩΜΕΓΑ©', '#/plataforma'], ...SUB.filter((q) => q.k !== k && q !== s).map((q) => [q.t.toLowerCase(), q.h])] }); };
 const base = { fam: 'decision', color: '#050A14' };
 // Sin políticas publicadas por ahora (Emmanuel, 8-dic-2026): una sola línea al final, y se platican al contactar.
-const POL = '<p class="pol">OMEGA© está sujeto a políticas de uso. Las revisamos contigo al contactarnos.</p>';
+const POL = '<p class="pol">ΩΜΕΓΑ© está sujeto a políticas de uso. Las revisamos contigo al contactarnos.</p>';
 
 const producto = {
-  ...base, titulo: 'OMEGA©', fotos: ['viento'],
-  html: () => `<section class="escena tren" data-esc="t" style="--alto:470"><div class="fijo">${placa([[-1, .2, '<span class="omega-logo" role="img" aria-label="OMEGA©"></span>Tus datos, vueltos decisiones.', 'OMEGA© toma los datos de tus sistemas y los vuelve conocimiento por temas. Por ejemplo, la rotación de personal del turno de noche.', 'h1'], [.2, .38, 'Indicadores: esto ya pasó.', 'La vía de atrás ya se recorrió. El turno de la noche se quedó corto y la empresa gasta de más en horas extra. Eso no cambia.'], [.38, .56, 'Predicciones: esto puede pasar.', 'Adelante todavía no hay vía. Las tres salidas son de luz porque todavía no ocurren. Solo se enseñan si las respalda un modelo real.'], [.56, .74, 'La mesa de decisión.', 'La causa raíz, su evidencia y tres alternativas, cada una con lo que se espera. Decide una persona: escoge una.', 'h2', `<div class="caminos">${VIAS.map((v, i) => `<button type="button" data-via="${i}" aria-pressed="false" style="--c:${v.c}">${v.n}</button>`).join('')}</div>`], [.74, 1.01, 'Queda vigilada.', 'Cada decisión lleva un umbral y un plazo. Cada luz verde es algo que se comprobó. Si en el plazo no mejora lo esperado, vuelve a la mesa.', 'h2', '<p class="lig"><button type="button" class="enl" id="otra-via">Escoger otra vía</button></p>']])}</div></section>
+  ...base, titulo: 'ΩΜΕΓΑ©', fotos: ['viento'],
+  html: () => `<section class="escena tren" data-esc="t" style="--alto:470"><div class="fijo">${placa([[-1, .2, '<span class="omega-logo" role="img" aria-label="ΩΜΕΓΑ©"></span>Tus datos, vueltos decisiones.', 'ΩΜΕΓΑ© toma los datos de tus sistemas y los vuelve conocimiento por temas. Por ejemplo, la rotación de personal del turno de noche.', 'h1'], [.2, .38, 'Indicadores: esto ya pasó.', 'La vía de atrás ya se recorrió. El turno de la noche se quedó corto y la empresa gasta de más en horas extra. Eso no cambia.'], [.38, .56, 'Predicciones: esto puede pasar.', 'Adelante todavía no hay vía. Las tres salidas son de luz porque todavía no ocurren. Solo se enseñan si las respalda un modelo real.'], [.56, .74, 'La mesa de decisión.', 'La causa raíz, su evidencia y tres alternativas, cada una con lo que se espera. Decide una persona: escoge una.', 'h2', `<div class="caminos">${VIAS.map((v, i) => `<button type="button" data-via="${i}" aria-pressed="false" style="--c:${v.c}">${v.n}</button>`).join('')}</div>`], [.74, 1.01, 'Queda vigilada.', 'Cada decisión lleva un umbral y un plazo. Cada luz verde es algo que se comprobó. Si en el plazo no mejora lo esperado, vuelve a la mesa.', 'h2', '<p class="lig"><button type="button" class="enl" id="otra-via">Escoger otra vía</button></p>']])}</div></section>
 ${cineHTML('plataforma')}
 ${filas('Cómo trabaja', DEC.como, 'como')}
-${dice('Tus sistemas ya saben qué pasó.', 'Lo que falta es saber por qué, qué puede pasar ahora, qué opciones hay y qué resultó la última vez que decidieron. Eso hace OMEGA©, sobre los sistemas que ya tienes.')}
+${dice('Tus sistemas ya saben qué pasó.', 'Lo que falta es saber por qué, qué puede pasar ahora, qué opciones hay y qué resultó la última vez que decidieron. Eso hace ΩΜΕΓΑ©, sobre los sistemas que ya tienes.')}
 ${foco('Por qué las decisiones tardan', DEC.duele, 'cruce')}
 ${rebs('Míralo por partes', SUB)}
 ${empieza('¿Qué decisión se te está atorando?', 'Con una fuente, una decisión concreta y un reporte que ya uses alcanza para probarlo.', 'Pedir una evaluación', 'cabina', '', POL)}`,
@@ -46,7 +46,7 @@ const IMP = [C.azul, C.cian, C.verde, C.ambar, C.naranja, C.rojo];
 const FA = DEC.antes.map((q, i) => ({ ...q, color: IMP[i] }));
 const impacto = {
   ...base, titulo: 'Qué cambia', fotos: FA.map((q) => q.foto),
-  html: () => `<section class="escena franjas" data-esc="franjas" style="--alto:230" aria-label="Antes y después"><div class="fijo"><h1 class="fr-t"><span data-paso="-1,.45">Así se trabaja hoy.</span><span data-paso=".45,1.01">Así con OMEGA©.</span></h1><ul class="fr-l quieta">${FA.map((d, i) => `<li><a href="#/plataforma/impact" data-i="${i}" tabindex="-1" style="--c:${d.color}"><span>${d.sub}. Antes: ${d.a}</span> <b>Después: ${d.b}</b></a></li>`).join('')}</ul></div></section>
+  html: () => `<section class="escena franjas" data-esc="franjas" style="--alto:230" aria-label="Antes y después"><div class="fijo"><h1 class="fr-t"><span data-paso="-1,.45">Así se trabaja hoy.</span><span data-paso=".45,1.01">Así con ΩΜΕΓΑ©.</span></h1><ul class="fr-l quieta">${FA.map((d, i) => `<li><a href="#/plataforma/impact" data-i="${i}" tabindex="-1" style="--c:${d.color}"><span>${d.sub}. Antes: ${d.a}</span> <b>Después: ${d.b}</b></a></li>`).join('')}</ul></div></section>
 ${pila('Qué ve cada quien', DEC.rol, ['torre', 'discos', 'biblioteca', 'escalera', 'cruce', 'oficinas'])}<section class="opaco letra"><p class="ilus">Situaciones ilustrativas; no son una promesa de ahorro. Lo que cambie en tu caso depende de las fuentes, la calidad de los datos, los permisos y el alcance que se valide contigo.</p></section>${prox('impact')}`,
   esc: { franjas: () => new Bandas({ filas: FA, arriba: (m) => m.movil ? 148 : Math.max(168, m.h * .2) }) }, listo(raiz, S) { franjasListo(raiz, S.escena('franjas')); raiz.querySelectorAll('.fr-l a').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); })); },
 };
@@ -90,6 +90,6 @@ ${cineHTML('sf2')}
 ${acor('Lo que nos van a preguntar', [{ t: '¿Cuándo sale?', d: 'Cuando esté lista. Todavía no hay fecha pública.', foto: 'reloj' }, { t: '¿Puedo empezar hoy?', d: 'Sí. La versión actual ya construye aplicaciones, reportes, formularios e interfaces, dentro de SAP y fuera de SAP.', foto: 'racks', x: enl('Cómo trabaja hoy', '#/software-factory') }, { t: '¿Y lo que haga con la 1?', d: 'Es tuyo: la solución funcionando y su documentación.', foto: 'biblioteca' }, { t: '¿Cómo me entero?', d: 'Escríbenos y te buscamos antes de enseñarla en público.', foto: 'luces', }], 'sf2')}${empieza('Que no te la cuenten.', 'Deja tus datos y te la enseñamos antes que a nadie.', 'Quiero verla primero', 'volcan')}`,
   esc: { dos: () => new Pelicula(new Ciudad()), dos2: () => new Adentro() },
 };
-// OMEGA© vive en /plataforma; las direcciones viejas /decision-7 siguen llegando a la misma página.
+// ΩΜΕΓΑ© vive en /plataforma; las direcciones viejas /decision-7 siguen llegando a la misma página.
 const PLA = { '': producto, '/impact': impacto, '/how-it-works': resuelve, '/demo': demo, '/use-cases': casos, '/security': seguridad, '/pilot': piloto };
 export const rutasDecision = () => ({ ...Object.fromEntries(Object.entries(PLA).flatMap(([k, v]) => [['/plataforma' + k, v], ['/decision-7' + k, v]])), '/software-factory-2': sf2 });
